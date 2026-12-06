@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I VID SOFT LLC</title>
+<meta name="description" content="I VID SOFT LLC: data center staffing, IT consulting and technology services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE  confident IT services firm; clear, practical, hiring-forward
+   IDEA   a data hall: rows of racks, status lights, colour-coded cable runs
+   PICTURE a lit rack row under an overhead cable tray in the hero, LEDs blinking
+   COLOUR  cold-aisle blue field, graphite racks, hot-aisle orange accent, white ground
+   TYPE    Calibri (Carlito fallback) for all text
+   LAYOUT  title across the top, rack row full width beneath; phone stacks title, racks, buttons */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#0f1419,#e9edf2);--mut:light-dark(#4b5661,#a5afba);
+--line:light-dark(#dde3ea,#28313c);--soft:light-dark(color-mix(in srgb,var(--blue) 8%,#fff),#151b24);--card:light-dark(#ffffff,#141920);
+--blue:#0a4fe0;--deep:#0838b0;--deeper:#062a85;--mid:#1d55d6;--lite:#8fb3ff;--pale:#dbe6ff;--hot:#ff5a1f;--hot2:#e84a12;--blue2:light-dark(#0a4fe0,#5b93ff);--rack:#161b22;--ok:#18c26b;--err:light-dark(#c4231b,#ff7a70)}
+:root[data-pal=teal]{--blue:#0d7c74;--deep:#0a645e;--deeper:#074a46;--mid:#12948b;--lite:#84d3cb;--pale:#d3f1ee;--hot:#ff6b3d;--hot2:#e85a2c;--blue2:light-dark(#0d7c74,#4fd1c5)}
+:root[data-pal=crimson]{--blue:#b3202a;--deep:#921a22;--deeper:#6e1319;--mid:#c93a43;--lite:#f3a3a7;--pale:#fbdcdd;--hot:#1f2933;--hot2:#000000;--blue2:light-dark(#b3202a,#ff8a8f)}
+:root[data-pal=indigo]{--blue:#3b3fc4;--deep:#2f32a0;--deeper:#22247a;--mid:#5357d8;--lite:#a9abf5;--pale:#e0e1fc;--hot:#ff7a29;--hot2:#ea6614;--blue2:light-dark(#3b3fc4,#a5a8ff)}
+:root[data-pal=emerald]{--blue:#047857;--deep:#036048;--deeper:#024a37;--mid:#059669;--lite:#86e0bf;--pale:#d1f5e7;--hot:#f08c00;--hot2:#d97a00;--blue2:light-dark(#047857,#34d399)}
+:root[data-pal=slate]{--blue:#334155;--deep:#283445;--deeper:#1e2836;--mid:#475569;--lite:#9fb3c8;--pale:#e2e8f0;--hot:#0891b2;--hot2:#0e7490;--blue2:light-dark(#334155,#67e8f9)}
+:root[data-pal=purple]{--blue:#6d28d9;--deep:#5b21b6;--deeper:#4c1d95;--mid:#7c3aed;--lite:#c4b5fd;--pale:#ede9fe;--hot:#e8890c;--hot2:#cf7608;--blue2:light-dark(#6d28d9,#a78bfa)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Calibri,Carlito,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:var(--blue2)}
+h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(34px,5.2vw,58px)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:20px;line-height:1.25}
+p{margin:0 0 1em;max-width:68ch}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(1.5vw,14px)}
+.wrap{max-width:1680px;margin:0 auto}
+.lede{font-size:18px;color:var(--mut)}
+.soft{background:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:8px;font:600 16px Calibri,Carlito,system-ui,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.pri{background:var(--hot);color:#fff}
+.btn.pri:hover{background:var(--hot2)}
+.btn.out{border-color:currentColor;color:inherit;background:transparent}
+.btn.blue{background:var(--blue);color:#fff}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:16px;min-height:68px;padding-inline:max(1.5vw,14px);max-width:1720px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:19px;letter-spacing:-.01em;white-space:nowrap}
+.logo small{font-weight:600;color:var(--mut);font-size:13px}
+.links{display:flex;gap:6px;margin-left:clamp(32px,calc(22vw - 130px),260px);flex:1;align-items:center}
+.links a{color:var(--ink);text-decoration:none;font-weight:600;padding:10px 12px;border-radius:6px}
+.links a:hover,.links a.on{color:var(--blue2);background:var(--soft)}
+.links .btn{margin-left:14px;color:#fff;background:var(--hot)}
+.links .btn:hover{background:var(--hot2);color:#fff}
+#menu{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:8px;width:46px;height:46px;color:var(--ink);cursor:pointer}
+@media(max-width:900px){#menu{display:block}.links{display:none;margin-left:0;position:absolute;left:0;right:0;top:68px;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(1.5vw,14px) 16px}.links.open{display:flex}.links .btn{margin:8px 0 0}}
+/* hero */
+.hero{background:var(--blue);color:#fff;padding-bottom:0}
+.hero .lede{color:var(--pale)}
+.hero h1{max-width:22ch}
+.htop{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.paths{display:grid;gap:14px}
+.path{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 20px;border-radius:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;text-decoration:none;transition:background .2s,transform .2s}
+.path:hover{background:rgba(255,255,255,.18);transform:translateX(4px)}
+.path .ico{margin:0;background:#fff;color:var(--blue)}
+.path b{display:block;font-size:18px}
+.path span span{color:var(--pale);font-size:15px}
+.path .arr{font-size:22px}
+.hero .out{color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.scene{display:block;width:100%;height:clamp(220px,30vw,340px);margin-top:28px}
+.blink{animation:bl 2.4s steps(1) infinite}
+@keyframes bl{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.blink{animation:none}}
+.subhero{background:var(--blue);color:#fff}
+.subhero .lede{color:var(--pale)}
+.crumb{font-size:14px;color:var(--pale);margin-bottom:10px}
+.crumb a{color:#fff}
+@media(max-width:760px){.htop{grid-template-columns:1fr}}
+/* grids and cards */
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.g2{display:grid;gap:clamp(24px,4vw,56px);grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+@media(max-width:760px){.g2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:6px}
+.card p{color:var(--mut);margin:0}
+.card a.more{margin-top:auto;padding-top:10px;font-weight:600;text-decoration:none}
+.ico{width:44px;height:44px;border-radius:10px;background:var(--soft);display:grid;place-items:center;color:var(--blue2);margin-bottom:8px}
+.ico svg{width:24px;height:24px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.head p{margin:0}
+ul.tick{list-style:none;padding:0;margin:0 0 1em}
+ul.tick li{padding-left:26px;position:relative;margin:6px 0}
+ul.tick li::before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:7px;border-left:2.5px solid var(--hot);border-bottom:2.5px solid var(--hot);transform:rotate(-45deg)}
+/* steps as a cable run */
+.run{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;position:relative}
+.run::before{content:"";position:absolute;left:22px;right:22px;top:21px;height:4px;background:var(--hot);border-radius:2px}
+.step{position:relative}
+.step b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--bg);border:4px solid var(--hot);margin-bottom:14px;position:relative;color:var(--hot)}
+.step b svg{width:20px;height:20px}
+.step p{color:var(--mut);margin:0}
+@media(max-width:760px){.run{grid-template-columns:1fr}.run::before{left:21px;right:auto;top:10px;bottom:10px;width:4px;height:auto}.step{padding-left:64px}.step b{position:absolute;left:0;top:0}}
+/* industry strip */
+.inds{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.ind{display:flex;gap:12px;align-items:center;padding:16px;border-radius:10px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:600}
+.ind .ico{margin:0;flex:none}
+/* jobs */
+.filters{display:grid;gap:12px;grid-template-columns:minmax(0,1.6fr) repeat(4,minmax(0,1fr));margin-bottom:16px}
+@media(max-width:1000px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters .q{grid-column:1/-1}}
+@media(max-width:760px){.filters{grid-template-columns:1fr 1fr}.filters .q{grid-column:1/-1}}
+.jobs{display:grid;gap:12px}
+.job{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 20px;align-items:center;padding:20px;border:1px solid var(--line);border-left:6px solid var(--blue2);border-radius:10px;background:var(--card);text-decoration:none;color:var(--ink)}
+.job:hover{border-color:var(--blue2)}
+.job h3{margin:0 0 4px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--mut);font-size:15px}
+.meta span{white-space:nowrap}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--soft);color:var(--blue2)}
+@media(max-width:600px){.job{grid-template-columns:1fr}}
+.count{color:var(--mut);margin:0 0 12px}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:10px;text-align:center;color:var(--mut)}
+.jd{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:start}
+.jd aside{position:sticky;top:90px}
+@media(max-width:900px){.jd{grid-template-columns:1fr}.jd aside{position:static}}
+.facts{display:grid;gap:10px;margin:0}
+.facts div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.facts dt{color:var(--mut)}.facts dd{margin:0;font-weight:600;text-align:right}
+/* forms */
+form{display:grid;gap:18px}
+.fr{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:600px){.fr{grid-template-columns:1fr}}
+label{font-weight:600;display:block;margin-bottom:6px}
+label .req{color:var(--hot)}
+input,select,textarea{width:100%;font:16px Calibri,Carlito,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;min-height:46px}
+textarea{min-height:120px;resize:vertical}
+input[type=checkbox]{width:20px;height:20px;min-height:0;accent-color:var(--blue);flex:none;margin:2px 0 0}
+.cb{display:flex;gap:10px;align-items:flex-start;font-weight:500;margin:0}
+.cbs{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+fieldset{border:1px solid var(--line);border-radius:10px;padding:16px;margin:0}
+legend{font-weight:600;padding:0 6px}
+.err{color:var(--err);font-size:14px;margin-top:4px;min-height:0}
+.bad{border-color:var(--err)}
+.hint{color:var(--mut);font-size:14px;margin-top:4px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,3vw,32px)}
+.done{border:2px solid var(--ok);border-radius:12px;padding:24px;background:color-mix(in srgb,var(--ok) 8%,var(--bg))}
+.note{font-size:14px;color:var(--mut)}
+.ph{border-bottom:1.5px dashed var(--hot)}
+/* cta and footer */
+.cta{background:var(--rack);color:#fff}
+.cta .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.cta p{color:#b9c3cf;margin:0}
+footer{background:#0b0e12;color:#c3ccd6;font-size:15px}
+footer a{color:#e9eef4;text-decoration:none}
+footer a:hover{text-decoration:underline}
+.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid.four{grid-template-columns:1fr}}
+#overview{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){#overview{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#overview{grid-template-columns:1fr}}
+.bigind{display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
+.bigind>a{flex:0 0 calc((100% - 72px)/4)}
+@media(max-width:1000px){.bigind>a{flex-basis:calc((100% - 24px)/2)}}
+@media(max-width:560px){.bigind>a{flex-basis:100%}.indcard.big svg{height:180px}}
+.indcard.big svg{height:230px}
+.indcard.big h3{font-size:24px}
+.indcard.big p{font-size:17px}
+.fgrid{display:grid;gap:28px;grid-template-columns:minmax(0,1.5fr) repeat(5,minmax(0,1fr))}
+@media(max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid>div:first-child{grid-column:1/-1}}
+footer h4{color:#fff;margin:0 0 10px;font-size:15px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.legal{border-top:1px solid #222a33;margin-top:32px;padding-top:18px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+footer .logo{color:#fff}
+.view{display:none}.view.show{display:block}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px);padding-block:36px;border-top:1px solid var(--line)}
+.svc:first-child{border-top:0;padding-top:0}
+@media(max-width:760px){.svc{grid-template-columns:1fr}}
+.prose h2{font-size:26px;margin-top:1.4em}
+/* page header art */
+.subhero .wrap.art2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hart{display:block;width:100%;height:clamp(180px,22vw,280px)}
+@media(max-width:760px){.subhero .wrap.art2{grid-template-columns:1fr}.hart{height:180px}}
+/* animation classes */
+.pul{animation:pul 2.2s ease-in-out infinite}
+@keyframes pul{0%,100%{opacity:.2}50%{opacity:1}}
+.draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 4s linear infinite}
+@keyframes draw{70%,100%{stroke-dashoffset:0}}
+.spin{animation:spin 40s linear infinite;transform-box:view-box;transform-origin:300px 160px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow 3.6s ease-out infinite}
+@keyframes grow{0%{transform:scaleY(.15)}40%,85%{transform:scaleY(1)}100%{transform:scaleY(.15)}}
+.belt{animation:belt 7s linear infinite}
+@keyframes belt{0%{transform:translateX(-200px);opacity:0}10%,90%{opacity:1}100%{transform:translateX(200px);opacity:0}}
+.bob{animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+.card,.job,.ind{transition:transform .2s ease,box-shadow .2s ease,border-color .2s}
+.card:hover,.ind:hover{transform:translateY(-4px);box-shadow:0 10px 24px -12px rgba(10,40,120,.35)}
+.run.rv::before{transform:scaleX(0);transform-origin:left;transition:transform 1.4s ease .2s}
+.run.rv.in::before{transform:none}
+/* hiring ticker */
+.ticker{background:var(--rack);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font-weight:600}
+.ticker .tr{display:inline-flex;gap:40px;animation:tick 45s linear infinite;padding-left:40px}
+.ticker:hover .tr{animation-play-state:paused}
+.ticker a{color:#fff;text-decoration:none;display:inline-flex;gap:10px;align-items:center}
+.ticker a::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok)}
+.ticker b{color:var(--hot)}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.pul,.draw,.spin,.grow,.belt,.bob,.ticker .tr{animation:none}.draw{stroke-dashoffset:0}.rv{opacity:1;transform:none;transition:none}.ticker{overflow-x:auto}.run.rv::before{transform:none}}
+/* industry page */
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{padding:8px 14px;border-radius:999px;background:var(--soft);color:var(--blue2);font-weight:600;font-size:15px}
+.cnum{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.cnum .card h3{display:flex;gap:10px;align-items:center}
+.cnum .card h3 svg{width:22px;height:22px;color:var(--hot);flex:none}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pn a{font-weight:600;text-decoration:none}
+.indcard{padding:0;overflow:hidden;text-decoration:none;color:var(--ink)}
+.indcard svg{display:block;width:100%;height:170px;background:var(--blue)}
+.indcard .in2{padding:20px 22px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+:root[data-pal=crimson] .ticker b{color:#ff8a8f}
+:root[data-pal=crimson] .cta .btn.pri,:root[data-pal=crimson] .links .btn{background:var(--blue)}
+.pal{position:fixed;left:12px;bottom:12px;z-index:50;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 12px;box-shadow:0 8px 24px -10px rgba(0,0,0,.35);display:flex;flex-wrap:wrap;align-items:center;gap:8px;max-width:calc(100vw - 24px);font-size:14px}
+.pal{padding:6px}
+.pal:not(.open) button[data-p]{display:none}
+#palt{border-color:transparent}
+.pal button{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:600 14px Calibri,Carlito,system-ui,sans-serif;cursor:pointer}
+.pal button[aria-pressed=true]{border-color:var(--ink)}
+.pal i{display:inline-flex;width:30px;height:16px;border-radius:4px;overflow:hidden}
+.pal i span{flex:1}
+/* service boxes */
+.svcgrid{display:grid;gap:24px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1000px){.svcgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svcgrid{grid-template-columns:1fr}}
+.svcbox{padding:0;gap:0}
+.svchead{display:flex;align-items:center;gap:14px;padding:22px 24px;color:#fff;background:radial-gradient(400px 160px at 90% -20%,color-mix(in srgb,var(--lite) 50%,transparent),transparent 70%),linear-gradient(135deg,var(--blue),var(--deep))}
+.svchead h3{margin:0;font-size:21px;color:#fff}
+.svchead .ico{margin:0;flex:none;background:linear-gradient(145deg,#fff,var(--pale));color:var(--blue)}
+.svcbody{padding:22px 24px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
+.svcbody>p{color:var(--mut);margin:0 0 6px}
+.svcbody ul.tick{margin:0 0 16px}
+.svcbody .btn{margin-top:auto;align-self:flex-start}
+/* services v2 */
+.svcpic{position:relative;background:linear-gradient(160deg,var(--blue),var(--deep))}
+.svcpic svg{display:block;width:100%;height:200px}
+.svcpic::after{content:"";position:absolute;inset:0 0 50% 0;background:linear-gradient(180deg,rgba(255,255,255,.2),transparent);pointer-events:none}
+.svcpic .ico{position:absolute;left:24px;bottom:-22px;width:52px;height:52px;border-radius:14px;margin:0;background:linear-gradient(145deg,#fff,var(--pale));color:var(--blue);z-index:2;box-shadow:0 10px 20px -8px rgba(0,0,0,.35)}
+.svcpic .ico svg{width:26px;height:26px;height:26px}
+.svcbody{padding-top:38px}
+.svcbody h3{font-size:22px;margin:0 0 4px}
+.enq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:start}
+.enqart{height:220px;border-radius:16px;background:radial-gradient(400px 200px at 80% 0%,color-mix(in srgb,var(--lite) 45%,transparent),transparent 70%),linear-gradient(135deg,var(--blue),var(--deep));margin:8px 0 20px;box-shadow:0 20px 40px -24px color-mix(in srgb,var(--blue) 70%,transparent)}
+@media(max-width:900px){.enq{grid-template-columns:1fr}}
+/* fuller page headers */
+.subhero .more{color:var(--pale);max-width:60ch;margin:-4px 0 18px}
+.subhero .btn.out{color:#fff}
+.facts2{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:22px;max-width:640px}
+.facts2 div{padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.facts2 b{display:block;font-size:28px;line-height:1.1;color:#fff}
+.facts2 span{font-size:14px;color:var(--pale)}
+.artbox{position:relative;border-radius:22px;padding:14px;background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 30px 60px -30px rgba(0,0,0,.45);backdrop-filter:blur(6px)}
+.artbox .hart{height:clamp(240px,26vw,340px)}
+.ftag{position:absolute;padding:8px 14px;border-radius:999px;background:#fff;color:var(--deep);font-weight:700;font-size:14px;box-shadow:0 10px 24px -10px rgba(0,0,0,.4);white-space:nowrap}
+.ftag::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--hot);margin-right:8px;vertical-align:middle}
+.ft0{top:-14px;left:22px}.ft1{top:42%;right:-12px}.ft2{bottom:-14px;left:34%}
+@media(max-width:760px){.ft1{right:8px}.facts2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* compact service boxes */
+.svcgrid{gap:18px}
+.svcpic svg{height:140px}
+.svcpic .ico{width:42px;height:42px;left:18px;bottom:-18px;border-radius:12px}
+.svcpic .ico svg{width:22px;height:22px}
+.svcbody{padding:28px 18px 18px}
+.svcbody h3{font-size:19px}
+.svcbody>p{font-size:15px;line-height:1.45;margin-bottom:4px}
+.svcbody ul.tick{font-size:15px;margin-bottom:12px}
+.svcbody ul.tick li{margin:3px 0}
+.svcbody .btn{min-height:38px;padding:0 16px;font-size:15px}
+/* smaller what-we-offer */
+#v-services .band.soft h2{font-size:clamp(26px,2.6vw,32px)}
+#v-services .band.soft .head{margin-bottom:18px}
+.svcgrid{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+@media(max-width:1400px){.svcgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.svcgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svcgrid{grid-template-columns:1fr}}
+.svcpic svg{height:110px}
+.svcpic .ico{width:36px;height:36px;left:14px;bottom:-16px;border-radius:10px}
+.svcpic .ico svg{width:19px;height:19px}
+.svcbody{padding:24px 14px 14px}
+.svcbody h3{font-size:17px;line-height:1.2}
+.svcbody>p{font-size:14px}
+.svcbody ul.tick{font-size:14px;margin-bottom:10px}
+.svcbody ul.tick li{padding-left:22px;margin:2px 0}
+.svcbody .btn{min-height:34px;padding:0 12px;font-size:14px}
+/* square service boxes */
+.svcgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.svcgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svcgrid{grid-template-columns:1fr}}
+.svcbox{aspect-ratio:1/1;min-height:0}
+@media(max-width:1100px){.svcbox{aspect-ratio:auto}}
+.svcpic svg{height:clamp(120px,9.5vw,165px)}
+.svcbox .svcbody .row{margin-top:auto;padding-top:6px}
+.svcbody{padding:28px 22px 20px}
+.svcbody h3{font-size:20px}
+.svcbody>p{font-size:15.5px;line-height:1.55;margin:6px 0 10px}
+.svcbody ul.tick{font-size:15px}
+/* glossy finish */
+.hero,.subhero{background:radial-gradient(900px 520px at 88% -8%,color-mix(in srgb,var(--lite) 55%,transparent),transparent 62%),radial-gradient(760px 480px at -6% 108%,color-mix(in srgb,var(--deeper) 85%,transparent),transparent 60%),radial-gradient(600px 400px at 45% 40%,color-mix(in srgb,#fff 8%,transparent),transparent 70%),linear-gradient(135deg,var(--blue) 0%,var(--deep) 100%)}
+.hero h1,.subhero h1{text-shadow:0 2px 24px rgba(0,0,0,.18)}
+.btn{position:relative;overflow:hidden;isolation:isolate;transition:transform .2s,box-shadow .2s,background .2s}
+.btn::after{content:"";position:absolute;inset:-2px auto -2px -60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .7s ease;z-index:-1;pointer-events:none}
+.btn:hover::after{left:120%}
+.btn.pri,.links .btn{background:linear-gradient(180deg,color-mix(in srgb,var(--hot) 78%,#fff) 0%,var(--hot) 48%,var(--hot2) 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 8px 20px -8px color-mix(in srgb,var(--hot) 70%,transparent)}
+.btn.pri:hover,.links .btn:hover{transform:translateY(-2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 14px 26px -10px color-mix(in srgb,var(--hot) 80%,transparent)}
+.btn.blue{background:linear-gradient(180deg,color-mix(in srgb,var(--blue) 75%,#fff),var(--blue) 50%,var(--deep));box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 8px 20px -8px color-mix(in srgb,var(--blue) 70%,transparent)}
+.btn.out{background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.02));backdrop-filter:blur(6px)}
+.card,.job,.panel,.ind{background:linear-gradient(180deg,var(--card) 0%,color-mix(in srgb,var(--card) 93%,var(--blue)) 100%);border-color:color-mix(in srgb,var(--line) 70%,var(--blue));box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 1px 2px rgba(15,20,40,.06),0 18px 40px -26px color-mix(in srgb,var(--blue) 55%,transparent)}
+.card,.ind{position:relative;overflow:hidden}
+.card::after,.ind::after{content:"";position:absolute;top:0;bottom:0;left:-70%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-18deg);transition:left .8s ease;pointer-events:none}
+.card:hover::after,.ind:hover::after{left:130%}
+.card:hover,.ind:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 2px 4px rgba(15,20,40,.06),0 26px 50px -24px color-mix(in srgb,var(--blue) 65%,transparent)}
+.ico{background:linear-gradient(145deg,color-mix(in srgb,var(--blue) 16%,#fff),color-mix(in srgb,var(--blue) 30%,#fff));box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 4px 10px -4px color-mix(in srgb,var(--blue) 50%,transparent);color:var(--blue)}
+.indcard svg{background:linear-gradient(160deg,var(--blue),var(--deep))}
+.indcard::before{content:"";position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0));pointer-events:none;z-index:1}
+.path{background:linear-gradient(135deg,rgba(255,255,255,.22),rgba(255,255,255,.06));backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 18px 40px -22px rgba(0,0,0,.45)}
+.path .ico{background:linear-gradient(145deg,#fff,color-mix(in srgb,var(--pale) 80%,#fff))}
+.chip{background:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,.08));box-shadow:inset 0 1px 0 rgba(255,255,255,.3);backdrop-filter:blur(6px)}
+.soft{background:radial-gradient(1000px 400px at 100% 0%,color-mix(in srgb,var(--blue) 10%,transparent),transparent 70%),linear-gradient(180deg,var(--soft),color-mix(in srgb,var(--soft) 85%,var(--bg)))}
+.ticker{background:linear-gradient(180deg,#232b36,#11161c);box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.cta{background:radial-gradient(700px 300px at 90% 0%,color-mix(in srgb,var(--blue) 45%,transparent),transparent 70%),radial-gradient(600px 300px at 0% 100%,color-mix(in srgb,var(--hot) 25%,transparent),transparent 70%),linear-gradient(135deg,#1b222c,#0e1218)}
+header{background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 82%,transparent),color-mix(in srgb,var(--bg) 70%,transparent));backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 10px 30px -20px rgba(10,20,60,.35)}
+.logo svg{filter:drop-shadow(0 4px 8px color-mix(in srgb,var(--blue) 45%,transparent))}
+input,select,textarea{box-shadow:inset 0 1px 2px rgba(15,20,40,.06)}
+input:focus,select:focus,textarea:focus{border-color:var(--blue2);box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 18%,transparent)}
+:root[data-theme=dark] .card,:root[data-theme=dark] .job,:root[data-theme=dark] .panel,:root[data-theme=dark] .ind{box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 18px 40px -26px rgba(0,0,0,.6)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card,:root:not([data-theme=light]) .job,:root:not([data-theme=light]) .panel,:root:not([data-theme=light]) .ind{box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 18px 40px -26px rgba(0,0,0,.6)}:root:not([data-theme=light]) .ico{background:color-mix(in srgb,var(--blue) 25%,#151b24);color:var(--lite)}}
+:root[data-theme=dark] .ico{background:color-mix(in srgb,var(--blue) 25%,#151b24);color:var(--lite)}
+@media(prefers-reduced-motion:reduce){.btn::after,.card::after,.ind::after{display:none}}
+</style>
+</head>
+<body>
+<header>
+ <nav class="nav" aria-label="Main">
+  <a class="logo" href="#home" aria-label="I VID SOFT LLC home">
+   <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="var(--blue)"/><rect x="8" y="8" width="18" height="4" rx="1" fill="#fff"/><rect x="8" y="15" width="18" height="4" rx="1" fill="#fff"/><rect x="8" y="22" width="18" height="4" rx="1" fill="#fff"/><circle cx="23" cy="10" r="1.3" fill="var(--hot)"/><circle cx="23" cy="17" r="1.3" fill="#18c26b"/><circle cx="23" cy="24" r="1.3" fill="#18c26b"/></svg>
+   <span>I VID SOFT <small>LLC</small></span>
+  </a>
+  <button id="menu" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <div class="links" id="links">
+   <a href="#home" data-v="home">Home</a>
+   <a href="#about" data-v="about">About</a>
+   <a href="#services" data-v="services">Services</a>
+   <a href="#industries" data-v="industries">Industries</a>
+   <a href="#careers" data-v="careers">Careers</a>
+   <a href="#contact" data-v="contact">Contact</a>
+   <a class="btn" href="#apply">Apply now</a>
+  </div>
+ </nav>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="view" id="v-home">
+ <div class="band hero">
+  <div class="wrap">
+   <div class="htop">
+    <div>
+     <h1>Data center talent and technology services, ready when you build.</h1>
+     <p class="lede">I VID SOFT places skilled technicians, engineers and IT consultants on data center and enterprise projects, and delivers the infrastructure, cloud and software work behind them.</p>
+     <div class="row" style="margin-top:8px"><a class="btn pri" href="#careers">See open jobs</a><a class="btn out" href="#contact">Hire talent</a></div>
+     <div class="chips"><span class="chip">Data center staffing</span><span class="chip">Infrastructure services</span><span class="chip">Cloud and DevOps</span><span class="chip">Software development</span></div>
+    </div>
+    <div class="paths">
+     <a class="path" href="#careers"><span class="ico"><i data-i="grow"></i></span><span><b>Looking for work?</b><span>Software, data center and IT roles across 7 industries.</span></span><span class="arr">&rarr;</span></a>
+     <a class="path" href="#contact"><span class="ico"><i data-i="users"></i></span><span><b>Need talent?</b><span>Screened engineers and technicians, contract or direct hire.</span></span><span class="arr">&rarr;</span></a>
+     <a class="path" href="#services"><span class="ico"><i data-i="code"></i></span><span><b>Have a project?</b><span>Infrastructure, cloud, AI and custom software delivery.</span></span><span class="arr">&rarr;</span></a>
+    </div>
+   </div>
+   <svg class="scene" id="scene" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of a row of server racks with status lights under an overhead cable tray"></svg>
+  </div>
+ </div>
+ <div class="ticker" aria-label="Now hiring"><div class="tr" id="ticker"></div></div>
+
+ <div class="band">
+  <div class="wrap">
+   <div class="head"><div><h2>What we do</h2><p class="lede">Four ways we support teams that run critical infrastructure.</p></div><a class="btn out" href="#services">All services</a></div>
+   <div class="grid" id="overview"></div>
+  </div>
+ </div>
+
+ <div class="band soft">
+  <div class="wrap">
+   <div class="head"><div><h2>Industries we serve</h2><p class="lede">Teams where uptime, security and compliance matter.</p></div><a class="btn out" href="#industries">Explore industries</a></div>
+   <div class="bigind" id="homeinds"></div>
+  </div>
+ </div>
+
+ <div class="band">
+  <div class="wrap">
+   <h2>How we work</h2>
+   <p class="lede">A clear path from first call to people on site and systems in production.</p>
+   <div class="run" style="margin-top:32px">
+    <div class="step"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></b><h3>Discover</h3><p>We learn your site, schedule, skills gaps and compliance needs.</p></div>
+    <div class="step"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 6h16M4 12h10M4 18h7"/></svg></b><h3>Plan</h3><p>We agree on roles, headcount, engagement model and milestones.</p></div>
+    <div class="step"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg></b><h3>Deliver</h3><p>Screened people start on site, or our team builds and ships the work.</p></div>
+    <div class="step"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3"/></svg></b><h3>Support</h3><p>We check in regularly, backfill quickly and scale with your project.</p></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="band soft">
+  <div class="wrap">
+   <div class="head"><div><h2>Why teams choose I VID SOFT</h2><p class="lede">We focus on the work that keeps infrastructure running, and on the people who do it.</p></div><a class="btn out" href="#about">About us</a></div>
+   <div class="grid four">
+    <div class="card"><div class="ico" data-i="rack"></div><h3>Data center focus</h3><p>We know the roles, certifications and site rules behind critical facilities.</p></div>
+    <div class="card"><div class="ico" data-i="shield"></div><h3>Screened shortlists</h3><p>Candidates are checked for skills, availability and site requirements before you meet them.</p></div>
+    <div class="card"><div class="ico" data-i="cal"></div><h3>Flexible models</h3><p>Contract, contract-to-hire, direct hire or project-based delivery.</p></div>
+    <div class="card"><div class="ico" data-i="ppl"></div><h3>One partner for people and tech</h3><p>Staffing and technology services from the same accountable team.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+<section class="view" id="v-about">
+ <div class="band subhero" data-art="people" data-pg="about"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / About</div><h1>About I VID SOFT</h1><p class="lede">An IT staffing and technology services company focused on data centers and the systems that depend on them.</p></div></div>
+ <div class="band"><div class="wrap g2">
+  <div><h2>Who we are</h2><p>I VID SOFT LLC connects organizations with skilled technology professionals and delivers hands-on IT projects. Our roots are in staffing and consulting, and our focus is the fast-growing world of data centers: the technicians who rack and stack, the engineers who keep power and cooling running, and the network, cloud and software specialists who build on top.</p><p>We work with operators, contractors and enterprises that need dependable people quickly, and with companies that want a single team to plan, build and support their technology.</p></div>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">
+   <div class="card"><h3>Our mission</h3><p>Put the right technical people and solutions in place, on time, so critical systems stay up.</p></div>
+   <div class="card"><h3>Our approach</h3><p>Listen first, screen carefully, communicate often and stay accountable after the start date.</p></div>
+  </div>
+ </div></div>
+ <div class="band soft"><div class="wrap">
+  <h2>What we value</h2>
+  <div class="grid" style="margin-top:24px">
+   <div class="card"><h3>Safety and reliability</h3><p>Critical environments demand discipline. We respect site procedures and change controls.</p></div>
+   <div class="card"><h3>Integrity</h3><p>Honest timelines, clear pricing and candid feedback for clients and candidates.</p></div>
+   <div class="card"><h3>People first</h3><p>We treat candidates and consultants with respect and help them grow their careers.</p></div>
+   <div class="card"><h3>Practical technology</h3><p>We recommend what works for your team, not what is trendy.</p></div>
+  </div>
+ </div></div>
+ <div class="band"><div class="wrap g2">
+  <div><h2>Equal opportunity employer</h2><p>I VID SOFT LLC is an equal opportunity employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status or any other protected characteristic.</p></div>
+  <div><h2>Company details</h2><dl class="facts">
+   <div><dt>Legal name</dt><dd>I VID SOFT LLC</dd></div>
+   <div><dt>Headquarters</dt><dd class="ph" data-ph="addr"></dd></div>
+   <div><dt>Phone</dt><dd class="ph" data-ph="phone"></dd></div>
+   <div><dt>Email</dt><dd class="ph" data-ph="email"></dd></div>
+  </dl><p class="note" style="margin-top:10px">Details with an orange dashed underline are placeholders to confirm.</p></div>
+ </div></div>
+</section>
+
+<!-- SERVICES -->
+<section class="view" id="v-services">
+ <div class="band subhero" data-art="cloud" data-pg="services"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Services</div><h1>Services</h1><p class="lede">Staffing and delivery for data centers, infrastructure, cloud and software.</p></div></div>
+ <div class="band soft"><div class="wrap"><div class="head"><div><h2>What we offer</h2><p class="lede">Six ways we help teams build and run technology.</p></div><a class="btn pri" href="#enquire">Send an enquiry</a></div><div class="svcgrid" id="svclist"></div></div></div>
+ <div class="band" id="enquire"><div class="wrap enq">
+  <div class="enqside">
+   <h2>Tell us what you need</h2>
+   <p class="lede">Share a few details and our team will reply within one business day with next steps, profiles or a proposal.</p>
+   <svg class="hart enqart" id="enqart" viewBox="0 0 600 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Animated network illustration"></svg>
+   <ul class="tick"><li>Free consultation and estimate</li><li>Screened candidates in days, not weeks</li><li>One point of contact for people and projects</li></ul>
+  </div>
+  <div class="panel" id="sqwrap">
+   <form id="sqform" novalidate>
+    <div class="fr">
+     <div><label for="s-name">Full name <span class="req">*</span></label><input id="s-name" autocomplete="name" required><div class="err" id="e-s-name"></div></div>
+     <div><label for="s-co">Company <span class="req">*</span></label><input id="s-co" autocomplete="organization" required><div class="err" id="e-s-co"></div></div>
+    </div>
+    <div class="fr">
+     <div><label for="s-email">Work email <span class="req">*</span></label><input id="s-email" type="email" autocomplete="email" required><div class="err" id="e-s-email"></div></div>
+     <div><label for="s-phone">Phone</label><input id="s-phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div class="fr">
+     <div><label for="s-svc">Service of interest <span class="req">*</span></label><select id="s-svc" required></select><div class="err" id="e-s-svc"></div></div>
+     <div><label for="s-when">When do you need to start?</label><select id="s-when"><option>As soon as possible</option><option>Within 1 month</option><option>1 to 3 months</option><option>Just exploring</option></select></div>
+    </div>
+    <div><label for="s-msg">Project or hiring details <span class="req">*</span></label><textarea id="s-msg" placeholder="Roles, headcount, location, timeline or project scope"></textarea><div class="err" id="e-s-msg"></div></div>
+    <div><button class="btn pri" type="submit">Send enquiry</button></div>
+   </form>
+  </div>
+ </div></div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="view" id="v-industries">
+ <div class="band subhero" data-art="globe" data-pg="industries"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Industries</div><h1>Industries</h1><p class="lede">We bring the same care for uptime and compliance to every sector we serve.</p></div></div>
+ <div class="band soft"><div class="wrap"><div class="bigind" id="indlist"></div></div></div>
+</section>
+
+<!-- CAREERS -->
+<section class="view" id="v-careers">
+ <div class="band subhero" data-art="techs" data-pg="careers"><div class="wrap">
+  <div><div class="crumb"><a href="#home">Home</a> / Careers</div><h1>Build your career inside the data center.</h1><p class="lede">Technician, facilities, network and cloud roles with growing operators and enterprises. Apply once and our recruiters match you to the right site.</p>
+  <div class="row"><a class="btn pri" href="#jobs">Browse jobs</a><a class="btn out" style="color:#fff" href="#apply">Submit your resume</a></div></div>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <h2>Why work with us</h2>
+  <div class="grid" style="margin-top:24px">
+   <div class="card"><div class="ico" data-i="grow"></div><h3>Career growth</h3><p>Move from technician to lead, engineer or manager with support for certifications.</p></div>
+   <div class="card"><div class="ico" data-i="rack"></div><h3>Real infrastructure</h3><p>Work on new builds, migrations and live production halls.</p></div>
+   <div class="card"><div class="ico" data-i="cal"></div><h3>Shifts that fit</h3><p>Day, night and rotating schedules, contract and full-time options.</p></div>
+   <div class="card"><div class="ico" data-i="ppl"></div><h3>A recruiter in your corner</h3><p>Honest feedback, interview prep and check-ins after you start.</p></div>
+  </div>
+ </div></div>
+ <div class="band soft" id="jobs"><div class="wrap">
+  <div class="head"><div><h2>Open positions</h2><p class="lede">Data center, infrastructure and software jobs. Filter by area, location, job type or industry.</p></div></div>
+  <div class="filters">
+   <div class="q"><label for="fq">Search</label><input id="fq" type="search" placeholder="Title, skill or keyword"></div>
+   <div><label for="fc">Area</label><select id="fc"></select></div>
+   <div><label for="fl">Location</label><select id="fl"></select></div>
+   <div><label for="ft">Job type</label><select id="ft"></select></div>
+   <div><label for="fi">Industry</label><select id="fi"></select></div>
+  </div>
+  <p class="count" id="jcount"></p>
+  <div class="jobs" id="joblist"></div>
+  <p class="note" style="margin-top:14px">Listings shown are sample openings to replace with live roles.</p>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <h2>Our hiring process</h2>
+  <div class="run" style="margin-top:32px">
+   <div class="step"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v12M6 10l6 6 6-6"/></svg></b><h3>Apply</h3><p>Send your resume for a role or a general application.</p></div>
+   <div class="step"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 5h14v10H9l-4 4z"/></svg></b><h3>Recruiter call</h3><p>A 20 to 30 minute call about your skills, shifts and goals.</p></div>
+   <div class="step"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 6 2 6 5.5"/></svg></b><h3>Interview</h3><p>Technical and site interviews with the hiring team.</p></div>
+   <div class="step"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg></b><h3>Offer and onboarding</h3><p>Background checks, site badging and your first day plan.</p></div>
+  </div>
+ </div></div>
+</section>
+
+<!-- INDUSTRY DETAIL -->
+<section class="view" id="v-ind"><div id="inddetail"></div></section>
+
+<!-- JOB DETAIL -->
+<section class="view" id="v-job"><div id="jobdetail"></div></section>
+
+<!-- APPLY -->
+<section class="view" id="v-apply">
+ <div class="band subhero" data-art="devices" data-pg="apply"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / <a href="#careers">Careers</a> / Apply</div><h1>Apply to I VID SOFT</h1><p class="lede">Takes about five minutes. Fields marked * are required.</p></div></div>
+ <div class="band"><div class="wrap" style="max-width:860px">
+  <div class="panel" id="applywrap">
+  <form id="apform" novalidate>
+   <div><label for="a-pos">Position <span class="req">*</span></label><select id="a-pos" required></select><div class="err" id="e-a-pos"></div></div>
+   <div class="fr">
+    <div><label for="a-name">Full name <span class="req">*</span></label><input id="a-name" autocomplete="name" required><div class="err" id="e-a-name"></div></div>
+    <div><label for="a-email">Email <span class="req">*</span></label><input id="a-email" type="email" autocomplete="email" required><div class="err" id="e-a-email"></div></div>
+   </div>
+   <div class="fr">
+    <div><label for="a-phone">Phone <span class="req">*</span></label><input id="a-phone" type="tel" autocomplete="tel" required><div class="err" id="e-a-phone"></div></div>
+    <div><label for="a-loc">Current city and state <span class="req">*</span></label><input id="a-loc" autocomplete="address-level2" required><div class="err" id="e-a-loc"></div></div>
+   </div>
+   <div class="fr">
+    <div><label for="a-auth">Authorized to work in the US? <span class="req">*</span></label><select id="a-auth" required><option value="">Select</option><option>Yes, no sponsorship needed</option><option>Yes, will need sponsorship in future</option><option>No, need sponsorship now</option></select><div class="err" id="e-a-auth"></div></div>
+    <div><label for="a-exp">Years of relevant experience</label><select id="a-exp"><option>Less than 1</option><option>1 to 2</option><option selected>3 to 5</option><option>6 to 10</option><option>More than 10</option></select></div>
+   </div>
+   <div class="fr">
+    <div><label for="a-start">Earliest start date</label><input id="a-start" type="date"></div>
+    <div><label for="a-relo">Open to relocation or travel?</label><select id="a-relo"><option>No</option><option>Yes, relocation</option><option>Yes, travel</option><option>Yes, both</option></select></div>
+   </div>
+   <fieldset><legend>Shift preference</legend><div class="cbs">
+    <label class="cb"><input type="checkbox" name="shift" value="Day"> Day</label>
+    <label class="cb"><input type="checkbox" name="shift" value="Night"> Night</label>
+    <label class="cb"><input type="checkbox" name="shift" value="Weekend"> Weekend</label>
+    <label class="cb"><input type="checkbox" name="shift" value="Rotating"> Rotating</label>
+   </div></fieldset>
+   <fieldset><legend>Certifications</legend><div class="cbs" id="certs"></div></fieldset>
+   <div><label for="a-link">LinkedIn or portfolio URL</label><input id="a-link" type="url" placeholder="https://"></div>
+   <div><label for="a-cv">Resume <span class="req">*</span></label><input id="a-cv" type="file" accept=".pdf,.doc,.docx" required><div class="hint">PDF or Word, up to 5 MB.</div><div class="err" id="e-a-cv"></div></div>
+   <div><label for="a-msg">Anything else we should know?</label><textarea id="a-msg"></textarea></div>
+   <label class="cb"><input type="checkbox" id="a-ok"> <span>I agree that I VID SOFT may store my information to consider me for this and future roles. <span class="req">*</span></span></label><div class="err" id="e-a-ok"></div>
+   <div><button class="btn pri" type="submit">Submit application</button></div>
+  </form>
+  </div>
+ </div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="view" id="v-contact">
+ <div class="band subhero" data-art="pin" data-pg="contact"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Contact</div><h1>Contact us</h1><p class="lede">Tell us about your project or hiring need. We reply within one business day.</p></div></div>
+ <div class="band"><div class="wrap jd">
+  <div class="panel" id="ctwrap">
+   <form id="ctform" novalidate>
+    <div class="fr">
+     <div><label for="c-name">Name <span class="req">*</span></label><input id="c-name" autocomplete="name" required><div class="err" id="e-c-name"></div></div>
+     <div><label for="c-email">Work email <span class="req">*</span></label><input id="c-email" type="email" autocomplete="email" required><div class="err" id="e-c-email"></div></div>
+    </div>
+    <div class="fr">
+     <div><label for="c-co">Company</label><input id="c-co" autocomplete="organization"></div>
+     <div><label for="c-phone">Phone</label><input id="c-phone" type="tel" autocomplete="tel"></div>
+    </div>
+    <div><label for="c-topic">How can we help? <span class="req">*</span></label><select id="c-topic" required><option value="">Select</option><option>Hire data center talent</option><option>Data center services</option><option>IT staffing and consulting</option><option>Cloud, AI or software project</option><option>I am a job seeker</option><option>Something else</option></select><div class="err" id="e-c-topic"></div></div>
+    <div><label for="c-msg">Message <span class="req">*</span></label><textarea id="c-msg" required></textarea><div class="err" id="e-c-msg"></div></div>
+    <div><button class="btn pri" type="submit">Send message</button></div>
+   </form>
+  </div>
+  <aside class="panel">
+   <h3>Reach us directly</h3>
+   <dl class="facts">
+    <div><dt>Office</dt><dd class="ph" data-ph="addr"></dd></div>
+    <div><dt>Phone</dt><dd class="ph" data-ph="phone"></dd></div>
+    <div><dt>General</dt><dd class="ph" data-ph="email"></dd></div>
+    <div><dt>Careers</dt><dd class="ph" data-ph="jobs"></dd></div>
+    <div><dt>Hours</dt><dd class="ph">Mon to Fri, 9 am to 6 pm ET</dd></div>
+   </dl>
+   <p class="note" style="margin-top:12px">Contact details are placeholders until confirmed.</p>
+   <p style="margin:12px 0 0">Looking for a job? <a href="#careers">See open roles</a>.</p>
+  </aside>
+ </div></div>
+</section>
+
+<!-- PRIVACY / TERMS -->
+<section class="view" id="v-privacy">
+ <div class="band subhero"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Privacy policy</div><h1>Privacy policy</h1></div></div>
+ <div class="band"><div class="wrap prose" style="max-width:820px">
+  <p class="note">Starter text for review by your legal advisor before launch.</p>
+  <p>This policy explains how I VID SOFT LLC collects and uses information through this website.</p>
+  <h2>Information we collect</h2><p>When you contact us or apply for a job we collect the details you provide, such as your name, email, phone, location, work history and resume. We also collect basic technical data such as browser type and pages visited.</p>
+  <h2>How we use it</h2><p>We use your information to respond to inquiries, consider you for current and future roles, share your profile with prospective clients with your consent, and improve our website.</p>
+  <h2>Sharing</h2><p>We do not sell personal information. We share it only with clients you are being considered for, service providers who help us operate, or when required by law.</p>
+  <h2>Retention and your choices</h2><p>We keep candidate information while it is useful for recruiting, or as required by law. You may ask us to access, correct or delete your information by contacting us.</p>
+  <h2>Contact</h2><p>Questions about this policy: <span class="ph" data-ph="email"></span>.</p>
+ </div></div>
+</section>
+<section class="view" id="v-terms">
+ <div class="band subhero"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Terms of use</div><h1>Terms of use</h1></div></div>
+ <div class="band"><div class="wrap prose" style="max-width:820px">
+  <p class="note">Starter text for review by your legal advisor before launch.</p>
+  <p>By using this website you agree to these terms.</p>
+  <h2>Use of the site</h2><p>Content on this site is for general information about I VID SOFT LLC and its services. You agree not to misuse the site or attempt to interfere with its operation.</p>
+  <h2>Job listings</h2><p>Job listings describe current or expected openings and may change or close at any time. Submitting an application does not guarantee an interview or offer.</p>
+  <h2>Intellectual property</h2><p>The site design, text and graphics belong to I VID SOFT LLC unless stated otherwise.</p>
+  <h2>Limitation of liability</h2><p>The site is provided as is. I VID SOFT LLC is not liable for losses arising from use of the site to the extent permitted by law.</p>
+ </div></div>
+</section>
+</main>
+
+<div class="band cta"><div class="wrap">
+ <div><h2>Need people on site or a project delivered?</h2><p>Talk to our team about data center staffing and technology services.</p></div>
+ <div class="row"><a class="btn pri" href="#contact">Contact us</a><a class="btn out" style="color:#fff" href="#careers">Find a job</a></div>
+</div></div>
+
+<footer class="band">
+ <div class="wrap">
+  <div class="fgrid">
+   <div>
+    <a class="logo" href="#home"><svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="var(--blue)"/><rect x="8" y="8" width="18" height="4" rx="1" fill="#fff"/><rect x="8" y="15" width="18" height="4" rx="1" fill="#fff"/><rect x="8" y="22" width="18" height="4" rx="1" fill="#fff"/></svg><span>I VID SOFT LLC</span></a>
+    <p style="margin-top:12px">Data center staffing, IT consulting and technology services.</p>
+    <p style="margin:0"><span class="ph" data-ph="addr"></span><br><span class="ph" data-ph="phone"></span><br><span class="ph" data-ph="email"></span></p>
+   </div>
+   <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#industries">Industries</a></li><li><a href="#contact">Contact</a></li></ul></div>
+   <div><h4>Services</h4><ul id="fsvc"></ul></div>
+   <div><h4>Industries</h4><ul id="find"></ul></div>
+   <div><h4>Careers</h4><ul><li><a href="#careers">Open jobs</a></li><li><a href="#careers">Hiring process</a></li><li><a href="#apply">Apply</a></li></ul></div>
+   <div><h4>Legal</h4><ul><li><a href="#privacy">Privacy policy</a></li><li><a href="#terms">Terms of use</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© <span id="yr">2026</span> I VID SOFT LLC. All rights reserved.</span><span>Equal opportunity employer</span></div>
+ </div>
+</footer>
+
+<div class="pal" id="pal" role="group" aria-label="Color options"><button type="button" id="palt" aria-expanded="false" title="Color options"><i><span style="background:#0a4fe0"></span><span style="background:#0d7c74"></span><span style="background:#b3202a"></span><span style="background:#6d28d9"></span></i>Colors</button><button type="button" data-p="blue" aria-pressed="true"><i><span style="background:#0a4fe0"></span><span style="background:#062a85"></span><span style="background:#ff5a1f"></span></i>Blue (current)</button><button type="button" data-p="teal" aria-pressed="false"><i><span style="background:#0d7c74"></span><span style="background:#074a46"></span><span style="background:#ff6b3d"></span></i>Teal</button><button type="button" data-p="crimson" aria-pressed="false"><i><span style="background:#b3202a"></span><span style="background:#6e1319"></span><span style="background:#1f2933"></span></i>Crimson</button><button type="button" data-p="indigo" aria-pressed="false"><i><span style="background:#3b3fc4"></span><span style="background:#22247a"></span><span style="background:#ff7a29"></span></i>Indigo</button><button type="button" data-p="emerald" aria-pressed="false"><i><span style="background:#047857"></span><span style="background:#024a37"></span><span style="background:#f08c00"></span></i>Emerald</button><button type="button" data-p="slate" aria-pressed="false"><i><span style="background:#334155"></span><span style="background:#1e2836"></span><span style="background:#0891b2"></span></i>Slate</button><button type="button" data-p="purple" aria-pressed="false"><i><span style="background:#6d28d9"></span><span style="background:#4c1d95"></span><span style="background:#e8890c"></span></i>Purple</button></div>
+<script>
+{
+// ---- Company placeholders: replace before launch ----
+const CO={addr:"Office address to be confirmed",phone:"(555) 010-4800",email:"info@ividsoft.com",jobs:"careers@ividsoft.com"};
+
+const I={
+ rack:'<rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8 7h8M8 11h8M8 15h8"/>',
+ users:'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M16 5a3 3 0 0 1 0 6M18 14c2 .8 3 3 3 6"/>',
+ ppl:'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M16 5a3 3 0 0 1 0 6M18 14c2 .8 3 3 3 6"/>',
+ net:'<circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5M12 12l6 5"/>',
+ cloud:'<path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z"/>',
+ ai:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+ code:'<path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>',
+ bolt:'<path d="M13 2L5 14h6l-1 8 8-12h-6z"/>',
+ shield:'<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/>',
+ heart:'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
+ pill:'<rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-35 12 12)"/><path d="M9.5 8.5l5 7"/>',
+ bank:'<path d="M3 10l9-6 9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/>',
+ cart:'<circle cx="9" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/><path d="M3 4h2l2.5 11h11L21 8H6.5"/>',
+ tower:'<path d="M12 9v12M8 21l4-12 4 12M7 6a7 7 0 0 1 10 0M4.5 3.5a10.5 10.5 0 0 1 15 0"/>',
+ gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',
+ grow:'<path d="M4 18l6-6 4 4 6-8"/><path d="M15 8h5v5"/>',
+ cal:'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'
+};
+const ic=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+(I[k]||'')+'</svg>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const SVC=[
+ {k:"dc",d:"We place trained people inside live data halls, from rack and stack crews to facilities engineers who keep power and cooling stable. Every candidate is screened for site rules, badging and safety, so your shifts stay covered.",art:"techs",i:"rack",t:"Data center staffing",s:"Technicians, facilities engineers and network specialists for builds, migrations and daily operations.",b:["Data center technicians (rack and stack, smart hands)","Critical facilities: electrical, mechanical and controls","Structured cabling and fiber teams","NOC and operations analysts","Shift coverage and surge crews for new builds"]},
+ {k:"infra",d:"Our project teams handle the physical work behind new capacity and moves. We deploy and image hardware, migrate and consolidate data halls, keep asset records accurate and follow your change controls, so projects finish on schedule without disrupting running systems.",art:"dc",i:"bolt",t:"Data center infrastructure services",s:"Project delivery for hardware deployment, migrations and site operations.",b:["Hardware deployment, imaging and decommissioning","Data hall migrations and consolidation","Asset tracking and inventory audits","Operations runbooks and change management","Commissioning support for new capacity"]},
+ {k:"staff",d:"We find IT professionals who fit both your technology stack and your team. Whether you need a contractor next week, a contract-to-hire trial or a permanent hire, you get a short list of screened candidates instead of a pile of resumes.",art:"people",i:"users",t:"IT staffing and consulting",s:"Contract, contract-to-hire and direct-hire talent across IT.",b:["Systems, network and security engineers","Developers, QA and project managers","Contract, contract-to-hire and direct hire","Screened shortlists matched to your stack"]},
+ {k:"cloud",d:"We help you move workloads to the cloud and run them well once they are there. Our engineers plan the migration, automate infrastructure and deployments, and set up monitoring and recovery, then review cost and performance so the platform stays efficient.",art:"cloud",i:"cloud",t:"Cloud and DevOps",s:"Design, migrate and run workloads on public, private and hybrid cloud.",b:["Cloud readiness and migration planning","Infrastructure as code and CI/CD pipelines","Monitoring, backup and disaster recovery","Cost and performance reviews"]},
+ {k:"ai",d:"We turn scattered data into information your teams can act on. We build reliable pipelines and dashboards first, then add practical AI and automation, such as document processing and assistants, where they save real time for your staff.",art:"neural",i:"ai",t:"AI and data",s:"Practical AI, analytics and automation built on clean data.",b:["Data pipelines and warehousing","Dashboards and reporting","AI assistants and document automation","Workflow automation for operations teams"]},
+ {k:"dev",d:"We design, build and support the applications your customers and employees use every day. From websites and web apps to iOS and Android apps and custom integrations, we deliver working software and keep it maintained after launch.",art:"devices",i:"code",t:"Web, mobile and custom software",s:"Applications your customers and teams rely on every day.",b:["Websites and web applications","iOS and Android apps","Custom business software and integrations","Ongoing maintenance and support"]}
+];
+const IND=[
+ {k:"data-centers",i:"rack",art:"dc",t:"Data centers and colocation",s:"Staffing and services for hyperscale, colocation and enterprise data halls.",
+  h:"People and project delivery for data halls that never go dark.",
+  p:["Data center capacity is growing faster than the workforce that builds and runs it. Operators need technicians who can rack and stack on day one, facilities engineers who understand mission critical power and cooling, and project teams who can keep a build on schedule.","I VID SOFT supplies screened talent for new builds, expansions and steady-state operations, and delivers hands-on projects such as hardware deployments, migrations and audits."],
+  ch:[["Hiring at build speed","New halls need dozens of trained technicians at once, often on nights and weekends."],["Strict site rules","Background checks, badging, safety training and change controls before anyone touches a rack."],["Specialized skills","Electrical, mechanical, fiber and controls experience is scarce and in demand."],["Turnover and backfill","Every open seat on a shift is risk to uptime and service levels."]],
+  hl:["Surge crews for rack and stack, cabling and deployment","Critical facilities engineers and technicians for power and cooling","NOC and remote hands coverage around the clock","Hardware deployment, decommissioning and asset audits","Project coordinators to run schedules, vendors and punch lists"],
+  roles:["Data center technician","Critical facilities engineer","HVAC technician","Electrical commissioning technician","Structured cabling technician","NOC analyst","Operations manager","Project coordinator"],
+  sv:["dc","infra"],jobs:["dct-1","dct-2","cfe-1","hw-1","ops-1"]},
+ {k:"telecom",i:"tower",art:"tel",t:"Telecom and networking",s:"Network engineers, fiber crews and NOC teams for carriers and providers.",
+  h:"Network talent from the tower to the core.",
+  p:["Carriers, ISPs and network providers are upgrading fiber, expanding edge sites and automating operations. That work needs engineers and field crews who can deploy, test and support networks without disrupting customers.","We place network and fiber professionals and support rollouts, NOC operations and network modernization projects."],
+  ch:[["Fiber and edge expansion","More sites, more fiber and tighter rollout timelines."],["24x7 operations","Monitoring and escalation coverage across every shift."],["Network automation","Moving from manual changes to code-driven configuration."],["Field workforce","Reliable crews who can travel and work safely on site."]],
+  hl:["Network engineers for routing, switching and SD-WAN","Fiber splicing, termination and testing crews","NOC analysts and escalation engineers","Network automation with Python and Ansible","Rollout coordination and site documentation"],
+  roles:["Network engineer","Fiber technician","NOC analyst","Network automation engineer","Field technician","Rollout coordinator"],
+  sv:["dc","staff","cloud"],jobs:["net-1","cab-1","noc-1"]},
+ {k:"it-engineering",i:"gear",art:"circuit",t:"IT and engineering",s:"Technical talent and project delivery for engineering-led companies.",
+  h:"Engineers and IT specialists who ship.",
+  p:["Technology and engineering companies move fast and need people who can contribute from the first sprint. Gaps in infrastructure, DevOps or development slow every team that depends on them.","We provide contract and permanent engineers, and deliver infrastructure, cloud and software projects end to end."],
+  ch:[["Hard-to-fill roles","Senior infrastructure and DevOps engineers are in short supply."],["Shifting priorities","Projects start and change faster than hiring cycles."],["Legacy and cloud together","Teams run on-premises systems while moving to cloud."],["Quality at speed","Releases need automation, testing and monitoring built in."]],
+  hl:["Systems, cloud and DevOps engineers","Software developers, QA and project managers","Infrastructure as code and CI/CD pipelines","Linux and Windows server administration","Contract, contract-to-hire and direct hire"],
+  roles:["Linux administrator","Cloud engineer","DevOps engineer","Software developer","QA engineer","Project manager"],
+  sv:["staff","cloud","dev"],jobs:["sys-1","cld-1","net-1"]},
+ {k:"healthcare",i:"heart",art:"health",t:"Healthcare",s:"Secure systems and IT staff for providers, with privacy built in.",
+  h:"Reliable IT for teams that care for patients.",
+  p:["Hospitals, clinics and health organizations depend on systems that cannot go down, from electronic health records to imaging and connected devices. Every change has to respect patient privacy and regulatory rules.","We supply healthcare IT professionals and support infrastructure, cloud and application projects with security and privacy built in."],
+  ch:[["Always-on systems","Clinical systems need high availability and fast support."],["Privacy and compliance","Patient data must be protected under HIPAA."],["Aging infrastructure","Many sites run older servers and networks that need upgrades."],["Stretched IT teams","Small teams support large, complex environments."]],
+  hl:["Help desk, desktop and field support staff","Network and server upgrades for clinics and hospitals","Secure cloud hosting and backup","Data integration and reporting","Application development for patient and staff portals"],
+  roles:["Help desk analyst","Desktop support technician","Network engineer","Systems administrator","Data analyst","Application developer"],
+  sv:["staff","cloud","ai"],jobs:["noc-1","sys-1"]},
+ {k:"pharmaceutical",i:"pill",art:"pharma",t:"Pharmaceutical",s:"Validated systems, data and IT support for life sciences.",
+  h:"Validated technology for life sciences.",
+  p:["Pharmaceutical and life sciences companies run labs, manufacturing and research on regulated systems. Infrastructure and software changes need documentation, validation and careful change control.","We provide IT and data professionals experienced with regulated environments, and support lab, manufacturing and data projects."],
+  ch:[["Regulated environments","GxP and 21 CFR Part 11 requirements shape every change."],["Research data growth","Large datasets need storage, compute and governance."],["Lab and plant systems","Instruments and manufacturing systems need specialist support."],["Validation workload","Documentation and testing can slow projects down."]],
+  hl:["IT staff experienced with validated systems","Data pipelines and analytics for research teams","High-performance storage and compute support","Infrastructure qualification and documentation support","Application support for lab and quality systems"],
+  roles:["Systems administrator","Validation analyst","Data engineer","Infrastructure engineer","Application support analyst"],
+  sv:["staff","ai","infra"],jobs:["sys-1","cld-1"]},
+ {k:"banking-finance",i:"bank",art:"finance",t:"Banking and finance",s:"Resilient infrastructure and compliance-minded engineers.",
+  h:"Secure, resilient technology for financial services.",
+  p:["Banks, credit unions and financial firms need infrastructure that is secure, resilient and audit-ready. Downtime and security gaps carry direct financial and regulatory cost.","We place infrastructure, security and development professionals and support data center, cloud and application projects for financial teams."],
+  ch:[["Security and audit","Every system must stand up to regulators and auditors."],["Resilience","Disaster recovery and failover must be tested and proven."],["Modernization","Core systems need to connect with cloud and digital channels."],["Data and reporting","Leaders need accurate, timely data for decisions."]],
+  hl:["Infrastructure and security engineers","Disaster recovery planning and testing support","Cloud migration with security controls","Data warehousing and reporting","Web and mobile banking development"],
+  roles:["Infrastructure engineer","Security analyst","Network engineer","Data engineer","Full stack developer","Project manager"],
+  sv:["staff","cloud","dev"],jobs:["net-1","cld-1","sys-1"]},
+ {k:"retail-ecommerce",i:"cart",art:"retail",t:"Retail and e-commerce",s:"Scalable platforms, apps and peak-season support.",
+  h:"Technology that keeps stores and carts moving.",
+  p:["Retail and e-commerce teams need fast, reliable sites, apps and store systems, especially during peak seasons. Inventory, payments and fulfillment all depend on connected technology.","We build and support web and mobile commerce, integrate store and warehouse systems, and provide IT staff for busy seasons."],
+  ch:[["Peak traffic","Sites and apps must stay fast during sales and holidays."],["Connected systems","Store, warehouse and online systems need to share data."],["Customer experience","Shoppers expect fast, simple apps and checkout."],["Seasonal staffing","IT support needs rise and fall through the year."]],
+  hl:["E-commerce websites and mobile apps","Integrations for inventory, orders and payments","Cloud scaling and performance testing","Store and warehouse IT support","Dashboards for sales and operations"],
+  roles:["Web developer","Mobile developer","Cloud engineer","Field support technician","Data analyst","QA engineer"],
+  sv:["dev","cloud","ai"],jobs:["cld-1","hw-1"]}
+];
+const J=[
+ {id:"dct-1",t:"Data Center Technician I",c:"Operations",l:"Ashburn, VA",ty:"Contract-to-hire",sh:"Night, 4x10",x:"0 to 2 years",s:"Support daily operations in a large data hall: rack and stack, cabling, hardware swaps and smart-hands requests.",d:["Install, cable and label servers, storage and network gear","Replace failed drives, memory and power supplies","Run walkthroughs and log environmental issues","Follow tickets, change controls and safety rules"],r:["Basic server hardware knowledge","Comfortable lifting 50 lb and standing for long periods","Able to pass background check and site badging"],n:["CompTIA A+ or Server+"]},
+ {id:"cfe-1",t:"Critical Facilities Engineer",c:"Facilities",l:"Phoenix, AZ",ty:"Full-time",sh:"Rotating",x:"4+ years",s:"Operate and maintain electrical and mechanical systems that keep the data center online.",d:["Operate UPS, generators, switchgear and PDUs","Maintain CRAH, chillers and cooling plants","Respond to alarms and run emergency procedures","Coordinate vendor maintenance and method of procedure"],r:["Electrical or HVAC background (military or trade school welcome)","Experience with mission critical facilities","Comfortable with BMS and EPMS systems"],n:["Journeyman electrician or HVAC license","OSHA 10 or 30"]},
+ {id:"net-1",t:"Data Center Network Engineer",c:"Network and cabling",l:"Chicago, IL",ty:"Full-time",sh:"Day, on-call rotation",x:"5+ years",s:"Design, deploy and support data center switching and routing.",d:["Build and support spine and leaf fabrics","Plan and run network changes in maintenance windows","Automate config and monitoring"],r:["Strong routing and switching (BGP, OSPF, VXLAN)","Cisco, Arista or Juniper experience"],n:["CCNP or JNCIP","Python or Ansible"]},
+ {id:"noc-1",t:"NOC Analyst",c:"Operations",l:"Remote, US",ty:"Full-time",sh:"Rotating 24x7",x:"1 to 3 years",s:"Monitor systems and networks, triage alerts and coordinate fixes around the clock.",d:["Watch dashboards and respond to alerts","Open, update and escalate tickets","Coordinate with on-site technicians and vendors"],r:["Monitoring or help desk experience","Clear written communication"],n:["CompTIA Network+","ITIL Foundation"]},
+ {id:"sys-1",t:"Linux Systems Administrator",c:"Cloud and systems",l:"Dallas, TX",ty:"Contract-to-hire",sh:"Day",x:"3+ years",s:"Keep fleets of Linux servers patched, secure and automated.",d:["Build and patch RHEL and Ubuntu servers","Automate with Ansible and shell","Troubleshoot performance issues"],r:["Linux administration experience","Scripting in Bash or Python"],n:["RHCSA or RHCE"]},
+ {id:"cld-1",t:"Cloud Infrastructure Engineer",c:"Cloud and systems",l:"Remote, US",ty:"Full-time",sh:"Day",x:"4+ years",s:"Build hybrid cloud infrastructure that connects data centers with public cloud.",d:["Write Terraform for AWS, Azure or GCP","Design hybrid connectivity and identity","Build CI/CD and monitoring"],r:["Cloud engineering experience","Infrastructure as code"],n:["AWS or Azure certification","Kubernetes"]},
+ {id:"ops-1",t:"Data Center Operations Manager",c:"Project management",l:"Phoenix, AZ",ty:"Full-time",sh:"Day",x:"7+ years",s:"Lead technicians and facilities teams to keep a site safe, efficient and online.",d:["Manage staffing, shifts and training","Own uptime, incident reviews and KPIs","Work with customers and vendors on capacity and changes"],r:["Experience leading data center teams","Strong incident and change management"],n:["Uptime Institute or CDCP certification"]},
+ {id:"sw-dcim",ind:"data-centers",t:"DCIM Software Developer",c:"Software and data",l:"Ashburn, VA",ty:"Full-time",sh:"Day, hybrid",x:"3+ years",s:"Build integrations and tools that track power, space and assets across data halls.",d:["Develop integrations between DCIM, ticketing and inventory systems","Build dashboards for capacity, power and cooling","Automate asset and cable records"],r:["Python or C# development","REST APIs and SQL"],n:["Experience with DCIM platforms","Data center operations exposure"]},
+ {id:"sw-sre",ind:"data-centers",t:"Site Reliability Engineer",c:"Software and data",l:"Dallas, TX",ty:"Full-time",sh:"Day, on-call rotation",x:"4+ years",s:"Keep large-scale platforms reliable with automation, monitoring and incident response.",d:["Automate provisioning and recovery","Build monitoring, alerting and SLOs","Lead incident reviews and fixes"],r:["Linux, scripting and cloud experience","Kubernetes and infrastructure as code"],n:["Go or Python","Prometheus and Grafana"]},
+ {id:"sw-netdev",ind:"telecom",t:"Network Automation Developer",c:"Software and data",l:"Chicago, IL",ty:"Contract-to-hire",sh:"Day, hybrid",x:"3+ years",s:"Write code that configures, tests and monitors carrier networks.",d:["Build Python tools for network configuration","Create automated network tests","Integrate network data with monitoring platforms"],r:["Python development","Routing and switching knowledge"],n:["Ansible, NETCONF or gNMI","CCNA or higher"]},
+ {id:"sw-oss",ind:"telecom",t:"OSS/BSS Software Engineer",c:"Software and data",l:"Remote, US",ty:"Full-time",sh:"Day",x:"4+ years",s:"Develop the operations and billing systems that run a telecom business.",d:["Build and maintain provisioning and billing services","Integrate order, inventory and service systems","Improve performance and reliability"],r:["Java or Python backend development","Messaging and REST APIs"],n:["Telecom OSS/BSS experience"]},
+ {id:"sw-fs",ind:"it-engineering",t:"Full Stack Developer",c:"Software and data",l:"Remote, US",ty:"Contract",sh:"Day",x:"3+ years",s:"Build web applications from database to user interface.",d:["Develop features in React and Node.js","Design APIs and data models","Write tests and review code"],r:["JavaScript or TypeScript","React and Node.js","SQL databases"],n:["Cloud deployment experience"]},
+ {id:"sw-devops",ind:"it-engineering",t:"DevOps Engineer",c:"Software and data",l:"Dallas, TX",ty:"Full-time",sh:"Day, hybrid",x:"4+ years",s:"Build pipelines and platforms that help teams ship safely and often.",d:["Maintain CI/CD pipelines","Manage containers and Kubernetes","Write Terraform and automation"],r:["CI/CD tools and scripting","Docker and Kubernetes","AWS, Azure or GCP"],n:["Terraform certification"]},
+ {id:"sw-qa",ind:"it-engineering",t:"QA Automation Engineer",c:"Software and data",l:"Remote, US",ty:"Contract-to-hire",sh:"Day",x:"3+ years",s:"Design automated tests that keep releases fast and reliable.",d:["Write UI and API test automation","Add tests to CI pipelines","Track and report defects"],r:["Selenium, Playwright or Cypress","Java, Python or JavaScript"],n:["Performance testing"]},
+ {id:"sw-hl7",ind:"healthcare",t:"Healthcare Integration Developer",c:"Software and data",l:"Columbus, OH",ty:"Full-time",sh:"Day, hybrid",x:"3+ years",s:"Connect clinical systems using HL7 and FHIR interfaces.",d:["Build and support HL7 and FHIR interfaces","Map and transform clinical data","Troubleshoot interface errors with care teams"],r:["Interface engine experience","HL7 v2 or FHIR"],n:["Epic or Cerner experience"]},
+ {id:"sw-net",ind:"healthcare",t:".NET Developer, Patient Portals",c:"Software and data",l:"Atlanta, GA",ty:"Contract",sh:"Day",x:"3+ years",s:"Build secure web apps that patients and staff use every day.",d:["Develop features in C# and ASP.NET","Protect patient data with secure coding","Work with designers and analysts"],r:["C# and .NET","SQL Server","Understanding of HIPAA"],n:["Azure experience"]},
+ {id:"sw-de",ind:"pharmaceutical",t:"Data Engineer, Life Sciences",c:"Software and data",l:"Remote, US",ty:"Full-time",sh:"Day",x:"4+ years",s:"Build data pipelines for research, clinical and manufacturing teams.",d:["Build ETL pipelines and data models","Ensure data quality and lineage","Support analysts and scientists"],r:["Python and SQL","Spark or a cloud data platform"],n:["GxP data experience"]},
+ {id:"sw-csv",ind:"pharmaceutical",t:"Software Validation Engineer",c:"Software and data",l:"Atlanta, GA",ty:"Contract",sh:"Day",x:"3+ years",s:"Validate software used in regulated lab and manufacturing settings.",d:["Write validation plans and test scripts","Execute and document testing","Support audits and change control"],r:["Computer system validation experience","21 CFR Part 11 knowledge"],n:["LIMS or MES experience"]},
+ {id:"sw-java",ind:"banking-finance",t:"Java Developer, Financial Services",c:"Software and data",l:"Chicago, IL",ty:"Full-time",sh:"Day, hybrid",x:"5+ years",s:"Build secure, high-volume services for payments and banking.",d:["Develop Java and Spring Boot services","Write secure, well-tested code","Support releases and production issues"],r:["Java and Spring Boot","Microservices and SQL"],n:["Payments or banking domain experience"]},
+ {id:"sw-mob",ind:"banking-finance",t:"Mobile Banking Developer",c:"Software and data",l:"Remote, US",ty:"Contract-to-hire",sh:"Day",x:"3+ years",s:"Build iOS and Android banking apps customers trust.",d:["Develop features in Swift, Kotlin or React Native","Implement secure login and payments","Fix bugs and improve performance"],r:["Native or React Native mobile development","Secure coding practices"],n:["Published apps in the app stores"]},
+ {id:"sw-appsec",ind:"banking-finance",t:"Application Security Engineer",c:"Software and data",l:"Dallas, TX",ty:"Full-time",sh:"Day",x:"5+ years",s:"Find and fix security weaknesses in financial applications.",d:["Run code reviews and security testing","Guide developers on secure design","Track and verify fixes"],r:["Application security testing","OWASP Top 10"],n:["CSSLP or OSCP"]},
+ {id:"sw-ecom",ind:"retail-ecommerce",t:"E-commerce Developer",c:"Software and data",l:"Remote, US",ty:"Contract",sh:"Day",x:"3+ years",s:"Build fast online stores and checkout experiences.",d:["Develop storefront and checkout features","Integrate payments, inventory and shipping","Improve site speed"],r:["JavaScript and a modern framework","E-commerce platform experience"],n:["Headless commerce"]},
+ {id:"sw-rn",ind:"retail-ecommerce",t:"React Native Developer",c:"Software and data",l:"Phoenix, AZ",ty:"Full-time",sh:"Day, hybrid",x:"3+ years",s:"Build the shopping app customers carry in their pockets.",d:["Build cross-platform app features","Connect to commerce and loyalty APIs","Ship releases to both app stores"],r:["React Native and TypeScript","REST or GraphQL APIs"],n:["Push notifications and analytics"]},
+ {id:"sw-bi",ind:"retail-ecommerce",t:"BI Developer, Retail Analytics",c:"Software and data",l:"Columbus, OH",ty:"Contract-to-hire",sh:"Day",x:"2+ years",s:"Turn sales, inventory and customer data into clear dashboards.",d:["Build Power BI or Tableau dashboards","Write SQL and data models","Work with merchandising and operations teams"],r:["SQL and a BI tool","Data modeling"],n:["Retail or e-commerce data"]}
+];
+// ---- animated illustrations (viewBox 600x320) ----
+const mk=seed=>()=>(seed=seed*16807%2147483647)/2147483647;
+const mo=(d,dur,beg,col)=>`<circle r="4" fill="${col||'#ffd23f'}"><animateMotion dur="${dur}s" begin="-${beg}s" repeatCount="indefinite" path="${d}"/></circle>`;
+const ground='<path d="M0 292H600" stroke="var(--lite)" stroke-width="3"/>';
+const ART={
+ net(sd){const r=mk(sd||11);const P=[];for(let i=0;i<13;i++)P.push([50+r()*500,40+r()*230]);let g='';
+  P.forEach((p,i)=>{const d=P.map((q,j)=>[Math.hypot(p[0]-q[0],p[1]-q[1]),j]).sort((a,b)=>a[0]-b[0]);[1,2].forEach(n=>{const q=P[d[n][1]];g+=`<path d="M${p[0]|0} ${p[1]|0}L${q[0]|0} ${q[1]|0}" stroke="var(--lite)" stroke-opacity=".55" stroke-width="2"/>`;if(r()<.45)g+=mo(`M${p[0]|0} ${p[1]|0}L${q[0]|0} ${q[1]|0}`,(1.5+r()*2).toFixed(1),(r()*3).toFixed(1))})});
+  P.forEach((p,i)=>{g+=i%4===0?`<circle class="pul" style="animation-delay:${i*.3}s" cx="${p[0]|0}" cy="${p[1]|0}" r="14" fill="none" stroke="var(--hot)" stroke-width="3"/><circle cx="${p[0]|0}" cy="${p[1]|0}" r="7" fill="var(--hot)"/>`:`<circle cx="${p[0]|0}" cy="${p[1]|0}" r="6" fill="#fff"/>`});return g},
+ people(){let g=ART.net(5);[[150,170],[300,110],[450,180]].forEach(([x,y],i)=>{g+=`<g class="bob" style="animation-delay:${i*.5}s"><circle cx="${x}" cy="${y}" r="38" fill="var(--deep)" stroke="#fff" stroke-width="3"/><circle cx="${x}" cy="${y-10}" r="11" fill="#fff"/><path d="M${x-20} ${y+24}c0-14 9-20 20-20s20 6 20 20z" fill="#fff"/></g>`});return g},
+ rack(){return rackArt(5,7)},
+ dc(){let g=rackArt(5,3);g+=mo('M0 30H600',4,0,'var(--hot)')+mo('M0 30H600',4,2,'#18c26b');return g},
+ globe(){let g='<circle cx="300" cy="160" r="120" fill="var(--deep)" stroke="#fff" stroke-width="3"/>';
+  for(let i=-2;i<=2;i++)g+=`<ellipse cx="300" cy="160" rx="${Math.abs(i)*30||2}" ry="120" fill="none" stroke="var(--lite)" stroke-width="1.5"/>`;
+  [-80,-40,0,40,80].forEach(y=>{const w=Math.sqrt(120*120-y*y);g+=`<path d="M${300-w} ${160+y}H${300+w}" stroke="var(--lite)" stroke-width="1.5"/>`});
+  const N=[[230,100],[360,90],[390,190],[250,220],[300,150]];
+  N.forEach((a,i)=>{const b=N[(i+2)%N.length];const d=`M${a[0]} ${a[1]}Q${(a[0]+b[0])/2} ${Math.min(a[1],b[1])-70} ${b[0]} ${b[1]}`;g+=`<path d="${d}" fill="none" stroke="#ffd23f" stroke-width="2.5" stroke-dasharray="6 6"/>`+mo(d,3,i*.6,'var(--hot)')});
+  N.forEach(a=>g+=`<circle cx="${a[0]}" cy="${a[1]}" r="7" fill="#fff"/>`);return g},
+ pin(){let g='';for(let x=0;x<=600;x+=50)g+=`<path d="M${x} 0V320" stroke="var(--mid)" stroke-width="1.5"/>`;for(let y=20;y<=320;y+=50)g+=`<path d="M0 ${y}H600" stroke="var(--mid)" stroke-width="1.5"/>`;
+  g+='<path d="M40 250C160 240 180 120 300 140S470 70 570 90" fill="none" stroke="#ffd23f" stroke-width="5" stroke-dasharray="12 10"/>';
+  g+='<circle class="pul" cx="300" cy="230" r="60" fill="none" stroke="#fff" stroke-width="3"/><ellipse cx="300" cy="232" rx="26" ry="8" fill="var(--deeper)"/>';
+  g+='<g class="bob"><path d="M300 228c-30-40-52-62-52-92a52 52 0 0 1 104 0c0 30-22 52-52 92z" fill="var(--hot)"/><circle cx="300" cy="136" r="20" fill="#fff"/></g>';return g},
+ tel(){let g=ground;
+  [[40,190,90],[140,220,60],[450,200,80],[530,170,110]].forEach(([x,y,w])=>{g+=`<rect x="${x}" y="${y}" width="${w>80?60:50}" height="${292-y}" fill="var(--deep)"/>`;for(let yy=y+14;yy<280;yy+=20)for(let xx=x+10;xx<x+(w>80?50:40);xx+=14)g+=`<rect x="${xx}" y="${yy}" width="6" height="9" fill="#ffd23f" opacity=".8"/>`});
+  g+='<path d="M300 70L255 292M300 70L345 292" stroke="#fff" stroke-width="6"/>';
+  for(let y=110;y<290;y+=36){const a=(y-70)/222*45;g+=`<path d="M${300-a} ${y}L${300+a+8} ${y+36}M${300+a} ${y}L${300-a-8} ${y+36}M${300-a} ${y}H${300+a}" stroke="var(--pale)" stroke-width="3"/>`}
+  g+='<rect x="282" y="60" width="10" height="34" fill="#fff"/><rect x="308" y="60" width="10" height="34" fill="#fff"/><circle cx="300" cy="52" r="6" fill="var(--hot)"/>';
+  [1,2,3].forEach(k=>{g+=`<path class="pul" style="animation-delay:${k*.35}s" d="M${322+k*16} ${70-k*14}Q${336+k*26} 77 ${322+k*16} ${84+k*14}" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path class="pul" style="animation-delay:${k*.35}s" d="M${278-k*16} ${70-k*14}Q${264-k*26} 77 ${278-k*16} ${84+k*14}" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`});
+  g+='<path d="M70 300H530" stroke="var(--hot)" stroke-width="4"/>'+mo('M70 300H530',2.5,0)+mo('M530 300H70',2.5,1.2);return g},
+ circuit(){let g='<rect x="40" y="30" width="520" height="260" rx="18" fill="var(--deep)" stroke="var(--lite)" stroke-width="3"/>';
+  const T=[];for(let i=0;i<5;i++){const y=118+i*21;T.push(`M360 ${y}H${390+i*22}V${i%2?62:258}H540`);T.push(`M240 ${y}H${210-i*22}V${i%2?258:62}H60`)}
+  T.forEach((d,i)=>{g+=`<path d="${d}" fill="none" stroke="var(--lite)" stroke-width="3"/>`;if(i%2===0||i===3)g+=mo(d,(2.4+i*.2).toFixed(1),i*.4)});
+  g+='<rect x="240" y="100" width="120" height="120" rx="8" fill="#161b22" stroke="#fff" stroke-width="2"/><rect x="262" y="122" width="76" height="76" rx="4" fill="#232b36"/><circle class="pul" cx="300" cy="160" r="14" fill="#18c26b"/>';
+  for(let i=0;i<5;i++)g+=`<rect x="${255+i*20}" y="88" width="8" height="12" fill="var(--pale)"/><rect x="${255+i*20}" y="220" width="8" height="12" fill="var(--pale)"/>`;return g},
+ health(){let g=ground;
+  g+='<rect x="110" y="120" width="200" height="172" fill="var(--pale)"/><rect x="110" y="110" width="200" height="14" fill="#fff"/><rect x="310" y="170" width="130" height="122" fill="var(--lite)"/>';
+  for(let y=140;y<270;y+=30)for(let x=128;x<300;x+=34)g+=`<rect x="${x}" y="${y}" width="20" height="16" fill="var(--blue)" opacity=".7"/>`;
+  for(let y=190;y<270;y+=30)for(let x=326;x<430;x+=34)g+=`<rect x="${x}" y="${y}" width="20" height="16" fill="var(--blue)" opacity=".6"/>`;
+  g+='<rect x="185" y="252" width="50" height="40" fill="var(--deep)"/><rect x="460" y="130" width="90" height="90" rx="14" fill="#fff"/><path d="M505 145V205M475 175H535" stroke="var(--hot)" stroke-width="16"/>';
+  g+='<path class="draw" d="M0 70H160l14-34 16 66 16-52 12 20H360l14-34 16 66 16-52 12 20H600" fill="none" stroke="var(--hot)" stroke-width="5" stroke-linejoin="round"/>';return g},
+ pharma(){let g=ground;const c=[300,160],R=62,H=[];for(let i=0;i<6;i++){const a=Math.PI/3*i;H.push([c[0]+R*Math.cos(a),c[1]+R*Math.sin(a)])}
+  let m='';H.forEach((p,i)=>{const q=H[(i+1)%6];m+=`<path d="M${p[0]|0} ${p[1]|0}L${q[0]|0} ${q[1]|0}" stroke="#fff" stroke-width="5"/>`;if(i%2===0){const o=[c[0]+(R+50)*Math.cos(Math.PI/3*i),c[1]+(R+50)*Math.sin(Math.PI/3*i)];m+=`<path d="M${p[0]|0} ${p[1]|0}L${o[0]|0} ${o[1]|0}" stroke="var(--pale)" stroke-width="4"/><circle cx="${o[0]|0}" cy="${o[1]|0}" r="14" fill="var(--hot)"/>`}});
+  H.forEach(p=>m+=`<circle cx="${p[0]|0}" cy="${p[1]|0}" r="11" fill="#fff"/>`);g+=`<g class="spin">${m}</g>`;
+  g+='<path d="M78 150V200L40 286H150L112 200V150Z" fill="var(--pale)" stroke="#fff" stroke-width="3"/><path d="M58 245L48 286H142L132 245Z" fill="#18c26b"/><rect x="70" y="140" width="50" height="12" rx="3" fill="#fff"/>';
+  [0,1,2].forEach(i=>g+=`<circle class="bob" style="animation-delay:${i*.6}s" cx="${84+i*12}" cy="${262-i*8}" r="${5-i}" fill="#fff"/>`);
+  g+='<rect x="480" y="190" width="70" height="102" rx="10" fill="var(--pale)"/><rect x="480" y="176" width="70" height="20" rx="6" fill="var(--hot)"/><rect x="492" y="220" width="46" height="40" rx="4" fill="#fff"/>';return g},
+ finance(){let g=ground;
+  g+='<path d="M60 120L170 70L280 120Z" fill="#fff"/><rect x="60" y="120" width="220" height="12" fill="var(--pale)"/>';
+  for(let i=0;i<4;i++)g+=`<rect x="${76+i*52}" y="138" width="20" height="134" fill="var(--pale)"/>`;
+  g+='<rect x="50" y="272" width="240" height="20" fill="#fff"/><circle cx="170" cy="100" r="10" fill="var(--hot)"/>';
+  [70,110,95,150,190].forEach((h,i)=>g+=`<rect class="grow" style="animation-delay:${i*.15}s" x="${330+i*48}" y="${292-h}" width="32" height="${h}" rx="3" fill="${i===4?'var(--hot)':'var(--lite)'}"/>`);
+  g+='<path class="draw" d="M330 230L378 200L426 214L474 160L522 100L560 70" fill="none" stroke="#ffd23f" stroke-width="5" stroke-linejoin="round"/>';return g},
+ techs(){let g=rackArt(5,7);[[170,225],[430,215]].forEach(([x,y],i)=>{g+=`<g class="bob" style="animation-delay:${i*.7}s"><circle cx="${x}" cy="${y}" r="44" fill="var(--hot)" stroke="#fff" stroke-width="4"/><circle cx="${x}" cy="${y-12}" r="13" fill="#fff"/><path d="M${x-23} ${y+28}c0-16 10-23 23-23s23 7 23 23z" fill="#fff"/><path d="M${x-15} ${y-22}a15 15 0 0 1 30 0z" fill="#ffd23f"/></g>`});return g},
+ cloud(){let g=ground;
+  g+='<g class="bob"><path d="M200 150a50 50 0 0 1 60-48a70 70 0 0 1 130 10a45 45 0 0 1 10 88H210a45 45 0 0 1-10-50z" fill="#fff"/><path d="M230 175h150" stroke="var(--pale)" stroke-width="10" stroke-linecap="round"/></g>';
+  [140,300,460].forEach((x,i)=>{g+=`<rect x="${x-40}" y="230" width="80" height="62" rx="6" fill="#1c232c"/><rect x="${x-32}" y="240" width="64" height="9" fill="#2a3340"/><rect x="${x-32}" y="256" width="64" height="9" fill="#2a3340"/><rect x="${x-32}" y="272" width="64" height="9" fill="#2a3340"/><circle class="blink" style="animation-delay:${i*.5}s" cx="${x+24}" cy="244" r="2.5" fill="#18c26b"/>`;const d=`M${x} 230C${x} 215 300 220 300 205`;g+=`<path d="${d}" fill="none" stroke="var(--lite)" stroke-width="3" stroke-dasharray="6 6"/>`+mo(d,1.6,i*.5,'#ffd23f')});
+  g+='<g class="bob" style="animation-delay:1s"><path d="M470 70a22 22 0 0 1 40-8a28 28 0 0 1 40 20a18 18 0 0 1-8 34h-70a20 20 0 0 1-2-46z" fill="var(--pale)" opacity=".8"/></g><g class="bob" style="animation-delay:.4s"><path d="M60 90a18 18 0 0 1 32-6a22 22 0 0 1 32 16a14 14 0 0 1-6 26H66a16 16 0 0 1-6-36z" fill="var(--pale)" opacity=".7"/></g>';return g},
+ neural(){let g='';const L=[3,5,5,2],X=[110,250,390,520],N=[];
+  L.forEach((n,i)=>{const col=[];for(let j=0;j<n;j++)col.push([X[i],160+(j-(n-1)/2)*52]);N.push(col)});
+  for(let i=0;i<N.length-1;i++)N[i].forEach((a,ai)=>N[i+1].forEach((b,bi)=>{const d=`M${a[0]} ${a[1]}L${b[0]} ${b[1]}`;g+=`<path d="${d}" stroke="var(--lite)" stroke-opacity=".45" stroke-width="1.6"/>`;if((ai+bi+i)%3===0)g+=mo(d,(1.4+((ai+bi)%3)*.4).toFixed(1),((ai*bi)%5)*.4,'#ffd23f')}));
+  N.forEach((col,i)=>col.forEach((p,j)=>g+=`<circle cx="${p[0]}" cy="${p[1]}" r="13" fill="${i===N.length-1?'var(--hot)':'#fff'}" stroke="var(--deep)" stroke-width="3"/>`+(i===N.length-1?`<circle class="pul" style="animation-delay:${j*.6}s" cx="${p[0]}" cy="${p[1]}" r="22" fill="none" stroke="var(--hot)" stroke-width="3"/>`:'')));return g},
+ devices(){let g=ground;
+  g+='<rect x="90" y="70" width="300" height="190" rx="12" fill="#161b22"/><rect x="104" y="84" width="272" height="160" rx="4" fill="#0e1116"/><path d="M60 262h360l-20 22H80z" fill="#c9d3e0"/>';
+  const lines=[[120,'#ff7a70',90],[140,'#8fd3ff',150],[120,'#ffd23f',120],[140,'#18c26b',180],[120,'#c4b5fd',100],[160,'#8fd3ff',130]];
+  lines.forEach(([x,c,w],i)=>g+=`<path class="draw" style="animation-delay:${i*.35}s;stroke-dasharray:${w};stroke-dashoffset:${w}" d="M${x} ${106+i*22}h${w}" stroke="${c}" stroke-width="8" stroke-linecap="round"/>`);
+  g+='<g class="bob"><rect x="440" y="80" width="100" height="190" rx="16" fill="#161b22"/><rect x="450" y="96" width="80" height="150" rx="6" fill="#fff"/><rect x="460" y="108" width="60" height="40" rx="4" fill="var(--pale)"/><rect x="460" y="156" width="44" height="8" rx="4" fill="#8f9bab"/><rect x="460" y="172" width="56" height="8" rx="4" fill="#c9d3e0"/><rect x="460" y="214" width="60" height="20" rx="6" fill="var(--hot)"/></g>';return g},
+ retail(){let g=ground;
+  g+='<rect x="40" y="236" width="520" height="14" rx="7" fill="#161b22"/>';for(let x=56;x<560;x+=40)g+=`<circle cx="${x}" cy="243" r="5" fill="#8f9bab"/>`;
+  [0,1,2].forEach(i=>g+=`<g class="belt" style="animation-delay:-${i*2.33}s"><g transform="translate(300 0)"><rect x="-30" y="186" width="60" height="50" rx="4" fill="#d9a066"/><path d="M-30 202H30M0 186V202" stroke="#a8743f" stroke-width="3"/></g></g>`);
+  g+='<rect x="410" y="34" width="120" height="180" rx="16" fill="#161b22"/><rect x="420" y="50" width="100" height="140" rx="6" fill="#fff"/><rect x="430" y="62" width="80" height="44" rx="4" fill="var(--pale)"/><rect x="430" y="114" width="50" height="8" fill="#8f9bab"/><rect x="430" y="160" width="80" height="20" rx="4" fill="var(--hot)"/>';
+  g+='<g class="bob"><path d="M70 70H96L118 160H200L218 98H106" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><circle cx="130" cy="182" r="11" fill="#fff"/><circle cx="190" cy="182" r="11" fill="#fff"/></g>';return g}
+};
+function rackArt(n,sd){const r=mk(sd);let g='<rect x="0" y="292" width="600" height="28" fill="var(--deeper)"/><rect x="0" y="24" width="600" height="12" fill="#c9d3e0"/>';
+ const w=86,gap=22,x0=(600-(n*w+(n-1)*gap))/2;
+ for(let i=0;i<n;i++){const x=x0+i*(w+gap),top=56;
+  g+=`<path d="M${x+w*.6} 36V${top}" stroke="${['var(--hot)','#ffd23f','#18c26b','#fff'][i%4]}" stroke-width="5"/><rect x="${x+8}" y="${top+6}" width="${w}" height="${292-top-6}" fill="var(--deeper)" opacity=".55"/><rect x="${x}" y="${top}" width="${w}" height="${292-top}" rx="4" fill="#1c232c"/><rect x="${x}" y="${top}" width="3" height="${292-top}" fill="#3a4757"/>`;
+  for(let y=top+14;y<276;y+=15){g+=`<rect x="${x+8}" y="${y}" width="${w-16}" height="11" rx="1.5" fill="#2a3340"/>`;const c=r()<.12?'var(--hot)':(r()<.35?'#7fb2ff':'#18c26b');g+=`<circle class="${r()<.45?'blink':''}" style="animation-delay:${(r()*2.4).toFixed(2)}s" cx="${x+w-16}" cy="${y+5.5}" r="2.4" fill="${c}"/>`}}
+ return g}
+const svgArt=(k,cls,label)=>`<svg class="${cls}" viewBox="0 0 600 320" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${label||'Illustration'}">${(ART[k]||ART.net)()}</svg>`;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const calm=root=>{if(RM)root.querySelectorAll('svg').forEach(s=>s.pauseAnimations&&s.pauseAnimations())};
+const CERTS=["CompTIA A+","CompTIA Network+","CompTIA Server+","CCNA or CCNP","BICSI","OSHA 10 or 30","Electrical or HVAC license","AWS or Azure","RHCSA or RHCE","CDCP or Uptime"];
+
+// placeholders
+document.querySelectorAll('[data-ph]').forEach(e=>{e.textContent=CO[e.dataset.ph];e.title="Placeholder: confirm before launch"});
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.querySelectorAll('.ico[data-i]').forEach(e=>e.innerHTML=ic(e.dataset.i));
+document.querySelectorAll('.path i[data-i]').forEach(e=>e.outerHTML=ic(e.dataset.i));
+
+// home + services + industries
+const $=id=>document.getElementById(id);
+$('overview').innerHTML=[SVC[0],SVC[1],SVC[2],SVC[3]].map(s=>`<div class="card"><div class="ico">${ic(s.i)}</div><h3>${s.t}</h3><p>${s.s}</p><a class="more" href="#services">Learn more</a></div>`).join('');
+$('homeinds').innerHTML=IND.map(d=>`<a class="card indcard big" href="#ind-${d.k}">${svgArt(d.art,'',d.t)}<div class="in2"><h3>${d.t}</h3><p>${d.s}</p><span style="margin-top:auto;padding-top:10px;font-weight:600;color:var(--blue2)">Explore ${d.t.toLowerCase()}</span></div></a>`).join('');
+const tk='<b>Now hiring</b>'+J.map(j=>`<a href="#job-${j.id}">${esc(j.t)}, ${esc(j.l)}</a>`).join('');
+$('ticker').innerHTML=tk+tk.replace(/<a /g,'<a tabindex="-1" aria-hidden="true" ');
+$('svclist').innerHTML=SVC.map(s=>`<div class="card svcbox" id="svc-${s.k}"><div class="svcpic">${svgArt(s.art,'',s.t)}<span class="ico">${ic(s.i)}</span></div><div class="svcbody"><h3>${s.t}</h3><p>${s.d}</p><ul class="tick">${s.b.slice(0,3).map(b=>`<li>${b}</li>`).join('')}</ul><div class="row" style="margin-top:auto"><a class="btn blue" href="#enquire" data-svc="${s.k}">Enquire now</a></div></div></div>`).join('');
+$('s-svc').innerHTML='<option value="">Select a service</option>'+SVC.map(s=>`<option value="${s.k}">${s.t}</option>`).join('')+'<option value="other">Something else</option>';
+$('enqart').innerHTML=ART.net(23);
+$('svclist').addEventListener('click',e=>{const b=e.target.closest('[data-svc]');if(!b)return;e.preventDefault();$('s-svc').value=b.dataset.svc;$('enquire').scrollIntoView({behavior:RM?'auto':'smooth'});setTimeout(()=>$('s-name').focus({preventScroll:true}),500)});
+const sqBlank=$('sqwrap').innerHTML;
+$('sqform').addEventListener('submit',ev=>{ev.preventDefault();const v=id=>$(id).value.trim();let ok=true;
+ ok=setErr('s-name',v('s-name')?'':'Enter your name.')&&ok;
+ ok=setErr('s-co',v('s-co')?'':'Enter your company.')&&ok;
+ ok=setErr('s-email',emailOk(v('s-email'))?'':'Enter a valid email address.')&&ok;
+ ok=setErr('s-svc',v('s-svc')?'':'Choose a service.')&&ok;
+ ok=setErr('s-msg',v('s-msg').length>=10?'':'Add a few words about your need.')&&ok;
+ if(!ok){const b=document.querySelector('#sqform .bad');if(b)b.focus();return}
+ $('sqwrap').innerHTML=`<div class="done" role="status"><h2>Thanks, ${esc(v('s-name').split(' ')[0])}.</h2><p>Your enquiry about <b>${esc($('s-svc').selectedOptions[0].textContent)}</b> for <b>${esc(v('s-co'))}</b> is ready.</p><p class="note">This preview is not yet connected to an inbox, so nothing was sent. Connect a form service before launch.</p></div>`;});
+$('indlist').innerHTML=IND.map(d=>`<a class="card indcard big" href="#ind-${d.k}">${svgArt(d.art,'',d.t)}<div class="in2"><h3>${d.t}</h3><p>${d.s}</p><span class="more" style="margin-top:auto;padding-top:10px;font-weight:600;color:var(--blue2)">Explore ${d.t.toLowerCase()}</span></div></a>`).join('');
+$('find').innerHTML=IND.map(d=>`<li><a href="#ind-${d.k}">${d.t}</a></li>`).join('');
+const nSW=J.filter(j=>j.c==='Software and data').length;
+const PG={
+ about:{p:'We partner with data center operators, contractors and enterprises to staff critical projects and deliver technology that stays up. One accountable team handles both people and projects.',b:[['#services','Our services','pri'],['#contact','Contact us','out']],f:[[SVC.length,'Service lines'],[IND.length,'Industries served'],[J.length,'Open roles'],['1 day','Reply time']],t:['People first','Safety and reliability','Integrity']},
+ services:{p:'From rack-and-stack crews and facilities engineers to cloud migrations, AI and custom apps, we cover the full stack with flexible engagement models.',b:[['#enquire','Send an enquiry','pri'],['#industries','Industries we serve','out']],f:[[SVC.length,'Service lines'],[3,'Engagement models'],[IND.length,'Industries'],['1 day','Reply time']],t:['Data center staffing','Cloud and DevOps','AI and data']},
+ industries:{p:'Every sector runs on infrastructure. We bring data center know-how, software talent and compliance-minded delivery to each industry we serve.',b:[['#contact','Talk to our team','pri'],['#careers','See jobs','out']],f:[[IND.length,'Industries'],[SVC.length,'Service lines'],[J.length,'Open roles'],[3,'Engagement models']],t:['Healthcare','Banking and finance','Telecom']},
+ careers:{p:'',b:[],f:[[J.length,'Open roles'],[nSW,'Software roles'],[IND.length,'Industries'],[3,'Job types']],t:['Day and night shifts','Certification support','Remote options']},
+ apply:{p:'Upload your resume, pick a role or send a general application, and a recruiter will reach out to talk about next steps.',b:[['#careers','Browse jobs first','out']],f:[['5 min','To apply'],[J.length,'Open roles'],['1 day','Recruiter reply']],t:['Resume upload','Any role','General applications']},
+ contact:{p:'Whether you need people on site next week or a partner for a long-term project, tell us what you need and we will respond with next steps.',b:[['#enquire','Project enquiry','pri'],['#careers','Find a job','out']],f:[['1 day','Reply time'],['Mon to Fri','Office hours'],[SVC.length,'Service lines']],t:['Hire talent','Start a project','Find a job']}
+};
+document.querySelectorAll('.subhero[data-art]').forEach(b=>{const w=b.querySelector('.wrap');w.classList.add('art2');const t=document.createElement('div');while(w.firstChild)t.appendChild(w.firstChild);w.appendChild(t);
+ const c=PG[b.dataset.pg]||{p:'',b:[],f:[],t:[]};
+ const lede=t.querySelector('.lede');let h='';
+ if(c.p)h+=`<p class="more">${c.p}</p>`;
+ if(c.b.length)h+=`<div class="row">${c.b.map(x=>`<a class="btn ${x[2]}" href="${x[0]}">${x[1]}</a>`).join('')}</div>`;
+ if(c.f.length)h+=`<div class="facts2">${c.f.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>`;
+ (lede?lede.parentElement:t).insertAdjacentHTML('beforeend',h);
+ w.insertAdjacentHTML('beforeend',`<div class="artbox">${svgArt(b.dataset.art,'hart')}${c.t.map((x,i)=>`<span class="ftag ft${i} bob" style="animation-delay:${i*.6}s">${x}</span>`).join('')}</div>`)});
+$('fsvc').innerHTML=SVC.map(s=>`<li><a href="#services">${s.t}</a></li>`).join('');
+
+// jobs
+const card=j=>`<a class="job" href="#job-${j.id}"><div><h3>${esc(j.t)}</h3><div class="meta"><span>${esc(j.l)}</span><span>${esc(j.ty)}</span><span>${esc(j.sh)}</span></div></div><span class="tag">${esc(j.c)}</span></a>`;
+// industry pages
+const svcBy=k=>SVC.find(s=>s.k===k);
+const showInd=k=>{
+ const i=IND.findIndex(x=>x.k===k),d=IND[i];
+ if(!d){$('inddetail').innerHTML='<div class="band"><div class="wrap"><h2>Industry not found</h2><p><a href="#industries">See all industries</a></p></div></div>';return}
+ const prev=IND[(i+IND.length-1)%IND.length],next=IND[(i+1)%IND.length];
+ const jobs=d.jobs.map(id=>J.find(j=>j.id===id)).filter(Boolean),sw=J.filter(j=>j.ind===d.k);
+ const chk='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 3v10M12 17v.5"/><circle cx="12" cy="12" r="10"/></svg>';
+ $('inddetail').innerHTML=`<div class="band subhero"><div class="wrap art2"><div><div class="crumb"><a href="#home">Home</a> / <a href="#industries">Industries</a> / ${d.t}</div><h1>${d.h}</h1><p class="lede">${d.s}</p><div class="row"><a class="btn pri" href="#contact">Talk to our team</a><a class="btn out" style="color:#fff" href="#ind-jobs-${d.k}">See jobs</a></div><div class="facts2"><div><b>${d.roles.length}</b><span>Roles we place</span></div><div><b>${d.sv.length}</b><span>Related services</span></div><div><b>${J.filter(j=>inInd(j,d.k)).length}</b><span>Open roles</span></div></div></div><div class="artbox">${svgArt(d.art,'hart',d.t+' illustration')}${d.roles.slice(0,3).map((x,i)=>`<span class="ftag ft${i} bob" style="animation-delay:${i*.6}s">${x}</span>`).join('')}</div></div></div>
+ <div class="band"><div class="wrap g2"><div><h2>${d.t}</h2>${d.p.map(x=>`<p>${x}</p>`).join('')}</div>
+  <div><h3>Roles we place</h3><div class="pills" style="margin:12px 0 28px">${d.roles.map(r=>`<span class="pill">${r}</span>`).join('')}</div>
+  <h3>Related services</h3><div class="grid" style="margin-top:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">${d.sv.map(svcBy).map(s=>`<a class="ind" href="#services"><span class="ico">${ic(s.i)}</span>${s.t}</a>`).join('')}</div></div></div></div>
+ <div class="band soft"><div class="wrap"><h2>Challenges we solve</h2><p class="lede">What we hear most from ${d.t.toLowerCase()} teams.</p><div class="cnum" style="margin-top:24px">${d.ch.map(c=>`<div class="card"><h3>${chk}${c[0]}</h3><p>${c[1]}</p></div>`).join('')}</div></div></div>
+ <div class="band"><div class="wrap g2"><div><h2>How I VID SOFT helps</h2><p class="lede">People and project delivery from one accountable team.</p><a class="btn blue" href="#contact">Start a conversation</a></div><ul class="tick" style="font-size:17px">${d.hl.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
+ <div class="band"><div class="wrap pn"><a href="#ind-${prev.k}">Previous: ${prev.t}</a><a href="#ind-${next.k}">Next: ${next.t}</a></div></div>`;
+ calm($('inddetail'));
+};
+
+const uniq=k=>[...new Set(J.map(j=>j[k]))].sort();
+const fill=(id,all,k)=>{$(id).innerHTML=`<option value="">${all}</option>`+uniq(k).map(v=>`<option>${esc(v)}</option>`).join('')};
+fill('fc','All areas','c');
+$('fi').innerHTML='<option value="">All industries</option>'+IND.map(d=>`<option value="${d.k}">${d.t}</option>`).join('');
+const inInd=(j,k)=>j.ind===k||IND.find(d=>d.k===k).jobs.includes(j.id);fill('fl','All locations','l');fill('ft','All types','ty');
+const filt=()=>{
+ const q=$('fq').value.trim().toLowerCase(),fi=$('fi').value,c=$('fc').value,l=$('fl').value,t=$('ft').value;
+ const r=[...J].sort((a,b)=>(b.c==='Software and data')-(a.c==='Software and data')).filter(j=>(!fi||inInd(j,fi))&&(!c||j.c===c)&&(!l||j.l===l)&&(!t||j.ty===t)&&(!q||[j.t,j.s,j.c,j.l,...j.d,...j.r,...j.n].join(' ').toLowerCase().includes(q)));
+ $('jcount').textContent=r.length+(r.length===1?' open position':' open positions');
+ $('joblist').innerHTML=r.length?r.map(card).join(''):'<div class="empty">No roles match those filters. <a href="#apply">Send a general application</a> and we will reach out when one opens.</div>';
+};
+['fq','fc','fl','ft','fi'].forEach(id=>$(id).addEventListener('input',filt));
+filt();
+
+const showJob=id=>{
+ const j=J.find(x=>x.id===id);
+ if(!j){$('jobdetail').innerHTML='<div class="band"><div class="wrap"><h2>That role is no longer open</h2><p><a href="#careers">See current openings</a></p></div></div>';return}
+ const li=a=>`<ul class="tick">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+ $('jobdetail').innerHTML=`<div class="band subhero"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / <a href="#careers">Careers</a> / ${esc(j.t)}</div><h1>${esc(j.t)}</h1><p class="lede">${esc(j.s)}</p></div></div>
+ <div class="band"><div class="wrap jd"><div><h2>What you will do</h2>${li(j.d)}<h2>What you need</h2>${li(j.r)}<h2>Nice to have</h2>${li(j.n)}<h2>Benefits</h2>${li(["Weekly pay for contract roles","Medical, dental and vision for eligible employees","Certification and training support","Recruiter support through onboarding"])}<p class="note">Sample listing. Benefits vary by role and client.</p></div>
+ <aside class="panel"><dl class="facts"><div><dt>Area</dt><dd>${esc(j.c)}</dd></div><div><dt>Location</dt><dd>${esc(j.l)}</dd></div><div><dt>Job type</dt><dd>${esc(j.ty)}</dd></div><div><dt>Schedule</dt><dd>${esc(j.sh)}</dd></div><div><dt>Experience</dt><dd>${esc(j.x)}</dd></div></dl><a class="btn pri" style="width:100%;margin-top:18px" href="#apply" data-job="${j.id}">Apply for this role</a><a class="btn out" style="width:100%;margin-top:10px" href="#careers">All jobs</a></aside></div></div>`;
+ $('jobdetail').querySelector('[data-job]').addEventListener('click',()=>{pick=j.id});
+};
+
+// apply form
+let pick='';
+$('a-pos').innerHTML='<option value="">Select a position</option><option value="general">General application</option>'+J.map(j=>`<option value="${j.id}">${esc(j.t)}, ${esc(j.l)}</option>`).join('');
+$('certs').innerHTML=CERTS.map(c=>`<label class="cb"><input type="checkbox" name="cert" value="${esc(c)}"> ${esc(c)}</label>`).join('');
+const setErr=(id,msg)=>{const f=$(id),e=$('e-'+id);if(e)e.textContent=msg||'';if(f)f.classList.toggle('bad',!!msg);return !msg};
+const emailOk=v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+const apBlank=$('applywrap').innerHTML;
+$('apform').addEventListener('submit',ev=>{
+ ev.preventDefault();
+ const v=id=>$(id).value.trim();let ok=true;
+ ok=setErr('a-pos',v('a-pos')?'':'Choose a position or general application.')&&ok;
+ ok=setErr('a-name',v('a-name')?'':'Enter your full name.')&&ok;
+ ok=setErr('a-email',emailOk(v('a-email'))?'':'Enter a valid email address.')&&ok;
+ ok=setErr('a-phone',v('a-phone').replace(/\D/g,'').length>=10?'':'Enter a phone number with area code.')&&ok;
+ ok=setErr('a-loc',v('a-loc')?'':'Enter your city and state.')&&ok;
+ ok=setErr('a-auth',v('a-auth')?'':'Select your work authorization.')&&ok;
+ const f=$('a-cv').files[0];
+ ok=setErr('a-cv',!f?'Attach your resume.':(f.size>5e6?'Resume must be 5 MB or smaller.':''))&&ok;
+ ok=setErr('a-ok',$('a-ok').checked?'':'Please agree so we can review your application.')&&ok;
+ if(!ok){const b=document.querySelector('#apform .bad');if(b)b.focus();return}
+ const sel=$('a-pos').selectedOptions[0].textContent;
+ $('applywrap').innerHTML=`<div class="done" role="status"><h2>Thanks, ${esc(v('a-name').split(' ')[0])}.</h2><p>Your application for <b>${esc(sel)}</b> with resume <b>${esc(f.name)}</b> is complete on this page.</p><p class="note">This preview is not yet connected to an inbox, so nothing was sent. Connect a form service before launch.</p><div class="row"><a class="btn blue" href="#careers">Back to jobs</a><button class="btn out" type="button" id="again">Start another application</button></div></div>`;
+ $('again').addEventListener('click',resetApply);
+ window.scrollTo(0,0);
+});
+function resetApply(){$('applywrap').innerHTML=apBlank;location.reload()}
+
+// contact form
+$('ctform').addEventListener('submit',ev=>{
+ ev.preventDefault();
+ const v=id=>$(id).value.trim();let ok=true;
+ ok=setErr('c-name',v('c-name')?'':'Enter your name.')&&ok;
+ ok=setErr('c-email',emailOk(v('c-email'))?'':'Enter a valid email address.')&&ok;
+ ok=setErr('c-topic',v('c-topic')?'':'Choose a topic.')&&ok;
+ ok=setErr('c-msg',v('c-msg').length>=10?'':'Add a few words about your need.')&&ok;
+ if(!ok){const b=document.querySelector('#ctform .bad');if(b)b.focus();return}
+ $('ctwrap').innerHTML=`<div class="done" role="status"><h2>Thanks, ${esc(v('c-name').split(' ')[0])}.</h2><p>Your message about <b>${esc(v('c-topic'))}</b> is ready.</p><p class="note">This preview is not yet connected to an inbox, so nothing was sent. Connect a form service before launch.</p></div>`;
+});
+
+// scroll reveal
+const io='IntersectionObserver' in window&&!RM?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08}):null;
+const reveal=()=>{if(!io)return;document.querySelectorAll('.view.show .card,.view.show .job,.view.show .ind,.view.show .run,.view.show .svc,.view.show .band h2').forEach((e,n)=>{if(e.classList.contains('rv'))return;e.classList.add('rv');e.style.transitionDelay=(n%4)*70+'ms';io.observe(e)})};
+// color option preview
+const setPal=k=>{if(k==='blue')delete document.documentElement.dataset.pal;else document.documentElement.dataset.pal=k;document.querySelectorAll('#pal button[data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===k));try{localStorage.setItem('ivid-pal',k)}catch(e){}};
+document.querySelectorAll('#pal button[data-p]').forEach(b=>b.addEventListener('click',()=>setPal(b.dataset.p)));
+$('palt').addEventListener('click',()=>{const o=$('pal').classList.toggle('open');$('palt').setAttribute('aria-expanded',o)});
+try{const k=localStorage.getItem('ivid-pal');if(k)setPal(k)}catch(e){}
+// router
+const VIEWS=['home','about','services','industries','careers','apply','contact','privacy','terms'];
+const route=()=>{
+ let h=location.hash.slice(1)||'home',v=h,anchor=null;
+ if(h.startsWith('job-')){v='job';showJob(h.slice(4))}
+ else if(h.startsWith('ind-jobs-')){v='careers';anchor='jobs';$('fi').value=h.slice(9);filt()}
+ else if(h.startsWith('ind-')){v='ind';showInd(h.slice(4))}
+ else if(h==='jobs'){v='careers';anchor='jobs'}
+ else if(h==='enquire'){v='services';anchor='enquire'}
+ else if(!VIEWS.includes(h))v='home';
+ document.querySelectorAll('.view').forEach(s=>s.classList.toggle('show',s.id==='v-'+v));
+ document.querySelectorAll('.links a[data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===(v==='job'||v==='apply'?'careers':v==='ind'?'industries':v)));
+ if(v==='apply'&&pick&&$('a-pos')){$('a-pos').value=pick}
+ $('links').classList.remove('open');$('menu').setAttribute('aria-expanded','false');
+ if(anchor)$(anchor).scrollIntoView();else window.scrollTo(0,0);
+ document.title=(v==='home'?'':(v==='job'?(J.find(x=>'job-'+x.id===h)||{t:'Job'}).t:v==='ind'?(IND.find(x=>'ind-'+x.k===h)||{t:'Industry'}).t:v[0].toUpperCase()+v.slice(1))+' · ')+'I VID SOFT LLC';
+ reveal();
+};
+window.addEventListener('hashchange',route);
+$('menu').addEventListener('click',()=>{const o=$('links').classList.toggle('open');$('menu').setAttribute('aria-expanded',o)});
+route();
+
+// hero scene: rack row under a cable tray
+const sc=$('scene');
+if(sc){
+ let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+ let g='<defs><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--deep)"/><stop offset="1" stop-color="var(--deeper)"/></linearGradient><linearGradient id="rk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#232b36"/><stop offset="1" stop-color="#151a21"/></linearGradient></defs>';
+ g+='<rect x="0" y="292" width="1200" height="48" fill="url(#fl)"/>';
+ for(let x=0;x<1200;x+=60)g+=`<path d="M${x} 292v48" stroke="var(--mid)" stroke-width="2"/>`;
+ g+='<path d="M0 316h1200" stroke="var(--mid)" stroke-width="2"/>';
+ // cable tray
+ g+='<rect x="0" y="22" width="1200" height="14" fill="#c9d3e0"/><rect x="0" y="34" width="1200" height="4" fill="#8f9bab"/>';
+ for(let x=20;x<1200;x+=80)g+=`<path d="M${x} 0v22" stroke="#8f9bab" stroke-width="4"/>`;
+ const cab=['var(--hot)','#ffd23f','#18c26b','#ffffff'];
+ const n=11,w=86,gap=18,tot=n*w+(n-1)*gap,x0=(1200-tot)/2;
+ for(let i=0;i<n;i++){
+  const x=x0+i*(w+gap),top=60;
+  // cable drop from tray
+  const cc=cab[i%cab.length];
+  g+=`<path d="M${x+w*.7} 38 C ${x+w*.7} 50, ${x+w*.6} 52, ${x+w*.6} ${top}" stroke="${cc}" stroke-width="5" fill="none"/>`;
+  // shadow, body, light edge
+  g+=`<rect x="${x+8}" y="${top+6}" width="${w}" height="${292-top-6}" fill="var(--deeper)" opacity=".55"/>`;
+  g+=`<rect x="${x}" y="${top}" width="${w}" height="${292-top}" rx="4" fill="url(#rk)"/>`;
+  g+=`<rect x="${x}" y="${top}" width="3" height="${292-top}" fill="#3a4757"/>`;
+  g+=`<rect x="${x}" y="${top}" width="${w}" height="10" rx="3" fill="#2c3644"/>`;
+  // units
+  for(let y=top+18;y<280;y+=14){
+   if(rnd()<.15)continue;
+   const h=rnd()<.25?24:10;if(y+h>284)break;
+   g+=`<rect x="${x+8}" y="${y}" width="${w-16}" height="${h}" rx="1.5" fill="#2a3340"/>`;
+   for(let k=0;k<4;k++)g+=`<rect x="${x+14+k*9}" y="${y+3}" width="6" height="${h-6}" fill="#1b222b"/>`;
+   const col=rnd()<.12?'var(--hot)':(rnd()<.35?'#7fb2ff':'#18c26b');
+   const bl=rnd()<.4;
+   g+=`<circle class="${bl?'blink':''}" style="animation-delay:${(rnd()*2.4).toFixed(2)}s" cx="${x+w-16}" cy="${y+h/2}" r="2.4" fill="${col}"/>`;
+   if(rnd()<.6)g+=`<circle cx="${x+w-24}" cy="${y+h/2}" r="2" fill="#18c26b"/>`;
+   y+=h-10;
+  }
+ }
+ sc.innerHTML=g;
+}
+}
+</script>
+</body>
+</html>
